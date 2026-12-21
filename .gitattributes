@@ -1,0 +1,7 @@
+# Préserver les fins de ligne LF des corpus et empreintes SHA-256 sous Windows
+*.conllu text eol=lf
+*.tsv text eol=lf
+data/SHA256SUMS text eol=lf
+
+# Préserver CRLF pour les scripts Windows
+*.cmd text eol=crlf
