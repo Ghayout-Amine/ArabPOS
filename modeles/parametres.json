@@ -1,0 +1,22 @@
+{
+  "CAMeLBERT_MLP": {
+    "scale": 0.65,
+    "threshold": 0.5,
+    "checkpoint": "7e267ca7bcbc2de97a6dedc74edd843f8188ae43f010c0d4e37e10fabd409244"
+  },
+  "CAMeLBERT_BiLSTM": {
+    "scale": 1.0,
+    "threshold": 0.9,
+    "checkpoint": "5df4add3923f367816e1988e30a7de80d6ba0529bef5c7d3edf0bbfa9bb0728a"
+  },
+  "Qwen_MLP": {
+    "scale": 0.65,
+    "threshold": 0.3,
+    "checkpoint": "a0f7010dda0bdbd240c5a54bc8f8777078d472e9adbdd69947e417d735936efd"
+  },
+  "Qwen_BiLSTM": {
+    "scale": 1.0,
+    "threshold": 0.3,
+    "checkpoint": "49a00d489e7500c970482f6580965e5294856cba22f06b813b793f483c532ea7"
+  }
+}

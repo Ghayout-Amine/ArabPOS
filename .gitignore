@@ -1,0 +1,42 @@
+# Environnements Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Variables d'environnement et secrets
+.env
+.env.*
+
+# IDE et éditeurs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Outils locaux / runtime agent
+.github/modernize/
+
+# Fichiers temporaires, journaux et système
+*.log
+*.tmp
+*.part
+*.class
+Thumbs.db
+.DS_Store
+Desktop.ini
+
+# Modèles lourds téléchargés automatiquement et caches Hugging Face
+modeles/camelbert/
+modeles/AlkhalilMorphSys2.jar
+modeles/qwen/
+modeles/Qwen*/
+.cache/
+hf_cache/
+huggingface/
+*.safetensors
+
+# Sorties d'entraînement et expériences locales
+entrainement/

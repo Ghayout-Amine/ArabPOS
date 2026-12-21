@@ -1,0 +1,752 @@
+id	groupe	texte	segmentation	upos
+1	noms	شاهد محمد الندوة.	شاهد محمد الندوة .	VERB PROPN NOUN PUNCT
+2	noms	سافر محمد إلى وجدة.	سافر محمد إلى وجدة .	VERB PROPN ADP PROPN PUNCT
+3	noms	رجع محمد من مكناس.	رجع محمد من مكناس .	VERB PROPN ADP PROPN PUNCT
+4	noms	محمد يدرس في مكناس.	محمد يدرس في مكناس .	PROPN VERB ADP PROPN PUNCT
+5	noms	حضرت مريم الندوة.	حضرت مريم الندوة .	VERB PROPN NOUN PUNCT
+6	noms	توجهت مريم إلى وجدة.	توجهت مريم إلى وجدة .	VERB PROPN ADP PROPN PUNCT
+7	noms	عادت مريم من مكناس.	عادت مريم من مكناس .	VERB PROPN ADP PROPN PUNCT
+8	noms	مريم تدرس في مكناس.	مريم تدرس في مكناس .	PROPN VERB ADP PROPN PUNCT
+9	lieux	مدينة وجدة جميلة.	مدينة وجدة جميلة .	NOUN PROPN ADJ PUNCT
+10	lieux	تستقبل وجدة الوفود.	تستقبل وجدة الوفود .	VERB PROPN NOUN PUNCT
+11	noms	ناقش محمد ومريم المشروع.	ناقش محمد و مريم المشروع .	VERB PROPN CCONJ PROPN NOUN PUNCT
+12	noms	قرأت مريم رسالة محمد.	قرأت مريم رسالة محمد .	VERB PROPN NOUN PROPN PUNCT
+13	noms	تابع أحمد المباراة.	تابع أحمد المباراة .	VERB PROPN NOUN PUNCT
+14	noms	انتقل أحمد إلى بركان.	انتقل أحمد إلى بركان .	VERB PROPN ADP PROPN PUNCT
+15	noms	قدم أحمد من الرباط.	قدم أحمد من الرباط .	VERB PROPN ADP PROPN PUNCT
+16	noms	أحمد يقيم في الرباط.	أحمد يقيم في الرباط .	PROPN VERB ADP PROPN PUNCT
+17	noms	نظمت فاطمة الحفل.	نظمت فاطمة الحفل .	VERB PROPN NOUN PUNCT
+18	noms	توجهت فاطمة إلى بركان.	توجهت فاطمة إلى بركان .	VERB PROPN ADP PROPN PUNCT
+19	noms	عادت فاطمة من الرباط.	عادت فاطمة من الرباط .	VERB PROPN ADP PROPN PUNCT
+20	noms	فاطمة تقيم في الرباط.	فاطمة تقيم في الرباط .	PROPN VERB ADP PROPN PUNCT
+21	lieux	مدينة بركان مشهورة.	مدينة بركان مشهورة .	NOUN PROPN ADJ PUNCT
+22	lieux	تستقبل بركان الوفود.	تستقبل بركان الوفود .	VERB PROPN NOUN PUNCT
+23	noms	ناقش أحمد وفاطمة المشروع.	ناقش أحمد و فاطمة المشروع .	VERB PROPN CCONJ PROPN NOUN PUNCT
+24	noms	قرأت فاطمة رسالة أحمد.	قرأت فاطمة رسالة أحمد .	VERB PROPN NOUN PROPN PUNCT
+25	noms	تابع يوسف الحفل.	تابع يوسف الحفل .	VERB PROPN NOUN PUNCT
+26	noms	ذهب يوسف إلى تاوريرت.	ذهب يوسف إلى تاوريرت .	VERB PROPN ADP PROPN PUNCT
+27	noms	قدم يوسف من أكادير.	قدم يوسف من أكادير .	VERB PROPN ADP PROPN PUNCT
+28	noms	يوسف يعيش في أكادير.	يوسف يعيش في أكادير .	PROPN VERB ADP PROPN PUNCT
+29	noms	حضرت سلمى المؤتمر.	حضرت سلمى المؤتمر .	VERB PROPN NOUN PUNCT
+30	noms	انتقلت سلمى إلى تاوريرت.	انتقلت سلمى إلى تاوريرت .	VERB PROPN ADP PROPN PUNCT
+31	noms	قدمت سلمى من أكادير.	قدمت سلمى من أكادير .	VERB PROPN ADP PROPN PUNCT
+32	noms	سلمى تقيم في أكادير.	سلمى تقيم في أكادير .	PROPN VERB ADP PROPN PUNCT
+33	lieux	مدينة تاوريرت هادئة.	مدينة تاوريرت هادئة .	NOUN PROPN ADJ PUNCT
+34	lieux	تستقبل تاوريرت المسافرين.	تستقبل تاوريرت المسافرين .	VERB PROPN NOUN PUNCT
+35	noms	ناقش يوسف وسلمى المشروع.	ناقش يوسف و سلمى المشروع .	VERB PROPN CCONJ PROPN NOUN PUNCT
+36	noms	قرأت سلمى رسالة يوسف.	قرأت سلمى رسالة يوسف .	VERB PROPN NOUN PROPN PUNCT
+37	noms	حضر عمر المؤتمر.	حضر عمر المؤتمر .	VERB PROPN NOUN PUNCT
+38	noms	سافر عمر إلى فاس.	سافر عمر إلى فاس .	VERB PROPN ADP PROPN PUNCT
+39	noms	رجع عمر من مراكش.	رجع عمر من مراكش .	VERB PROPN ADP PROPN PUNCT
+40	noms	عمر يدرس في مراكش.	عمر يدرس في مراكش .	PROPN VERB ADP PROPN PUNCT
+41	noms	شاهدت هناء العرض.	شاهدت هناء العرض .	VERB PROPN NOUN PUNCT
+42	noms	سافرت هناء إلى فاس.	سافرت هناء إلى فاس .	VERB PROPN ADP PROPN PUNCT
+43	noms	عادت هناء من مراكش.	عادت هناء من مراكش .	VERB PROPN ADP PROPN PUNCT
+44	noms	هناء تعيش في مراكش.	هناء تعيش في مراكش .	PROPN VERB ADP PROPN PUNCT
+45	lieux	مدينة فاس مشهورة.	مدينة فاس مشهورة .	NOUN PROPN ADJ PUNCT
+46	lieux	تستقبل فاس السياح.	تستقبل فاس السياح .	VERB PROPN NOUN PUNCT
+47	noms	ناقش عمر وهناء المشروع.	ناقش عمر و هناء المشروع .	VERB PROPN CCONJ PROPN NOUN PUNCT
+48	noms	قرأت هناء رسالة عمر.	قرأت هناء رسالة عمر .	VERB PROPN NOUN PROPN PUNCT
+49	noms	حضر خالد المؤتمر.	حضر خالد المؤتمر .	VERB PROPN NOUN PUNCT
+50	noms	سافر خالد إلى طنجة.	سافر خالد إلى طنجة .	VERB PROPN ADP PROPN PUNCT
+51	noms	وصل خالد من سلا.	وصل خالد من سلا .	VERB PROPN ADP PROPN PUNCT
+52	noms	خالد يعيش في سلا.	خالد يعيش في سلا .	PROPN VERB ADP PROPN PUNCT
+53	noms	نظمت أمل المؤتمر.	نظمت أمل المؤتمر .	VERB PROPN NOUN PUNCT
+54	noms	توجهت أمل إلى طنجة.	توجهت أمل إلى طنجة .	VERB PROPN ADP PROPN PUNCT
+55	noms	رجعت أمل من سلا.	رجعت أمل من سلا .	VERB PROPN ADP PROPN PUNCT
+56	noms	أمل تقيم في سلا.	أمل تقيم في سلا .	PROPN VERB ADP PROPN PUNCT
+57	lieux	مدينة طنجة جميلة.	مدينة طنجة جميلة .	NOUN PROPN ADJ PUNCT
+58	lieux	تستقبل طنجة الزوار.	تستقبل طنجة الزوار .	VERB PROPN NOUN PUNCT
+59	noms	ناقش خالد وأمل المشروع.	ناقش خالد و أمل المشروع .	VERB PROPN CCONJ PROPN NOUN PUNCT
+60	noms	قرأت أمل رسالة خالد.	قرأت أمل رسالة خالد .	VERB PROPN NOUN PROPN PUNCT
+61	noms	نظم ياسين المباراة.	نظم ياسين المباراة .	VERB PROPN NOUN PUNCT
+62	noms	توجه ياسين إلى تطوان.	توجه ياسين إلى تطوان .	VERB PROPN ADP PROPN PUNCT
+63	noms	عاد ياسين من الناظور.	عاد ياسين من الناظور .	VERB PROPN ADP PROPN PUNCT
+64	noms	ياسين يعيش في الناظور.	ياسين يعيش في الناظور .	PROPN VERB ADP PROPN PUNCT
+65	noms	تابعت خديجة المباراة.	تابعت خديجة المباراة .	VERB PROPN NOUN PUNCT
+66	noms	ذهبت خديجة إلى تطوان.	ذهبت خديجة إلى تطوان .	VERB PROPN ADP PROPN PUNCT
+67	noms	وصلت خديجة من الناظور.	وصلت خديجة من الناظور .	VERB PROPN ADP PROPN PUNCT
+68	noms	خديجة تقيم في الناظور.	خديجة تقيم في الناظور .	PROPN VERB ADP PROPN PUNCT
+69	lieux	مدينة تطوان هادئة.	مدينة تطوان هادئة .	NOUN PROPN ADJ PUNCT
+70	lieux	تستقبل تطوان الزوار.	تستقبل تطوان الزوار .	VERB PROPN NOUN PUNCT
+71	noms	ناقش ياسين وخديجة المشروع.	ناقش ياسين و خديجة المشروع .	VERB PROPN CCONJ PROPN NOUN PUNCT
+72	noms	قرأت خديجة رسالة ياسين.	قرأت خديجة رسالة ياسين .	VERB PROPN NOUN PROPN PUNCT
+73	noms	حضر حمزة المؤتمر.	حضر حمزة المؤتمر .	VERB PROPN NOUN PUNCT
+74	noms	ذهب حمزة إلى شفشاون.	ذهب حمزة إلى شفشاون .	VERB PROPN ADP PROPN PUNCT
+75	noms	قدم حمزة من جرادة.	قدم حمزة من جرادة .	VERB PROPN ADP PROPN PUNCT
+76	noms	حمزة يعمل في جرادة.	حمزة يعمل في جرادة .	PROPN VERB ADP PROPN PUNCT
+77	noms	نظمت أسماء الندوة.	نظمت أسماء الندوة .	VERB PROPN NOUN PUNCT
+78	noms	انتقلت أسماء إلى شفشاون.	انتقلت أسماء إلى شفشاون .	VERB PROPN ADP PROPN PUNCT
+79	noms	وصلت أسماء من جرادة.	وصلت أسماء من جرادة .	VERB PROPN ADP PROPN PUNCT
+80	noms	أسماء تعمل في جرادة.	أسماء تعمل في جرادة .	PROPN VERB ADP PROPN PUNCT
+81	lieux	مدينة شفشاون هادئة.	مدينة شفشاون هادئة .	NOUN PROPN ADJ PUNCT
+82	lieux	تستقبل شفشاون السياح.	تستقبل شفشاون السياح .	VERB PROPN NOUN PUNCT
+83	noms	ناقش حمزة وأسماء المشروع.	ناقش حمزة و أسماء المشروع .	VERB PROPN CCONJ PROPN NOUN PUNCT
+84	noms	قرأت أسماء رسالة حمزة.	قرأت أسماء رسالة حمزة .	VERB PROPN NOUN PROPN PUNCT
+85	noms	نظم بلال الحفل.	نظم بلال الحفل .	VERB PROPN NOUN PUNCT
+86	noms	ذهب بلال إلى مكناس.	ذهب بلال إلى مكناس .	VERB PROPN ADP PROPN PUNCT
+87	noms	قدم بلال من صفرو.	قدم بلال من صفرو .	VERB PROPN ADP PROPN PUNCT
+88	noms	بلال يعيش في صفرو.	بلال يعيش في صفرو .	PROPN VERB ADP PROPN PUNCT
+89	noms	حضرت سميرة العرض.	حضرت سميرة العرض .	VERB PROPN NOUN PUNCT
+90	noms	سافرت سميرة إلى مكناس.	سافرت سميرة إلى مكناس .	VERB PROPN ADP PROPN PUNCT
+91	noms	قدمت سميرة من صفرو.	قدمت سميرة من صفرو .	VERB PROPN ADP PROPN PUNCT
+92	noms	سميرة تعمل في صفرو.	سميرة تعمل في صفرو .	PROPN VERB ADP PROPN PUNCT
+93	lieux	مدينة مكناس هادئة.	مدينة مكناس هادئة .	NOUN PROPN ADJ PUNCT
+94	lieux	تستقبل مكناس الزوار.	تستقبل مكناس الزوار .	VERB PROPN NOUN PUNCT
+95	noms	ناقش بلال وسميرة المشروع.	ناقش بلال و سميرة المشروع .	VERB PROPN CCONJ PROPN NOUN PUNCT
+96	noms	قرأت سميرة رسالة بلال.	قرأت سميرة رسالة بلال .	VERB PROPN NOUN PROPN PUNCT
+97	noms	تابع علي المباراة.	تابع علي المباراة .	VERB PROPN NOUN PUNCT
+98	noms	سافر علي إلى الرباط.	سافر علي إلى الرباط .	VERB PROPN ADP PROPN PUNCT
+99	noms	وصل علي من القنيطرة.	وصل علي من القنيطرة .	VERB PROPN ADP PROPN PUNCT
+100	noms	علي يعمل في القنيطرة.	علي يعمل في القنيطرة .	PROPN VERB ADP PROPN PUNCT
+101	noms	نظمت إيمان المؤتمر.	نظمت إيمان المؤتمر .	VERB PROPN NOUN PUNCT
+102	noms	ذهبت إيمان إلى الرباط.	ذهبت إيمان إلى الرباط .	VERB PROPN ADP PROPN PUNCT
+103	noms	عادت إيمان من القنيطرة.	عادت إيمان من القنيطرة .	VERB PROPN ADP PROPN PUNCT
+104	noms	إيمان تعمل في القنيطرة.	إيمان تعمل في القنيطرة .	PROPN VERB ADP PROPN PUNCT
+105	lieux	مدينة الرباط كبيرة.	مدينة الرباط كبيرة .	NOUN PROPN ADJ PUNCT
+106	lieux	تستقبل الرباط المسافرين.	تستقبل الرباط المسافرين .	VERB PROPN NOUN PUNCT
+107	noms	ناقش علي وإيمان المشروع.	ناقش علي و إيمان المشروع .	VERB PROPN CCONJ PROPN NOUN PUNCT
+108	noms	قرأت إيمان رسالة علي.	قرأت إيمان رسالة علي .	VERB PROPN NOUN PROPN PUNCT
+109	noms	نظم سعيد العرض.	نظم سعيد العرض .	VERB PROPN NOUN PUNCT
+110	noms	سافر سعيد إلى أكادير.	سافر سعيد إلى أكادير .	VERB PROPN ADP PROPN PUNCT
+111	noms	قدم سعيد من آسفي.	قدم سعيد من آسفي .	VERB PROPN ADP PROPN PUNCT
+112	noms	سعيد يعيش في آسفي.	سعيد يعيش في آسفي .	PROPN VERB ADP PROPN PUNCT
+113	noms	حضرت هدى المباراة.	حضرت هدى المباراة .	VERB PROPN NOUN PUNCT
+114	noms	ذهبت هدى إلى أكادير.	ذهبت هدى إلى أكادير .	VERB PROPN ADP PROPN PUNCT
+115	noms	وصلت هدى من آسفي.	وصلت هدى من آسفي .	VERB PROPN ADP PROPN PUNCT
+116	noms	هدى تدرس في آسفي.	هدى تدرس في آسفي .	PROPN VERB ADP PROPN PUNCT
+117	lieux	مدينة أكادير كبيرة.	مدينة أكادير كبيرة .	NOUN PROPN ADJ PUNCT
+118	lieux	تستقبل أكادير الزوار.	تستقبل أكادير الزوار .	VERB PROPN NOUN PUNCT
+119	noms	ناقش سعيد وهدى المشروع.	ناقش سعيد و هدى المشروع .	VERB PROPN CCONJ PROPN NOUN PUNCT
+120	noms	قرأت هدى رسالة سعيد.	قرأت هدى رسالة سعيد .	VERB PROPN NOUN PROPN PUNCT
+121	noms	تابع بدر العرض.	تابع بدر العرض .	VERB PROPN NOUN PUNCT
+122	noms	انتقل بدر إلى مراكش.	انتقل بدر إلى مراكش .	VERB PROPN ADP PROPN PUNCT
+123	noms	عاد بدر من إفران.	عاد بدر من إفران .	VERB PROPN ADP PROPN PUNCT
+124	noms	بدر يدرس في إفران.	بدر يدرس في إفران .	PROPN VERB ADP PROPN PUNCT
+125	noms	نظمت لبنى المؤتمر.	نظمت لبنى المؤتمر .	VERB PROPN NOUN PUNCT
+126	noms	انتقلت لبنى إلى مراكش.	انتقلت لبنى إلى مراكش .	VERB PROPN ADP PROPN PUNCT
+127	noms	وصلت لبنى من إفران.	وصلت لبنى من إفران .	VERB PROPN ADP PROPN PUNCT
+128	noms	لبنى تقيم في إفران.	لبنى تقيم في إفران .	PROPN VERB ADP PROPN PUNCT
+129	lieux	مدينة مراكش مشهورة.	مدينة مراكش مشهورة .	NOUN PROPN ADJ PUNCT
+130	lieux	تستقبل مراكش الوفود.	تستقبل مراكش الوفود .	VERB PROPN NOUN PUNCT
+131	noms	ناقش بدر ولبنى المشروع.	ناقش بدر و لبنى المشروع .	VERB PROPN CCONJ PROPN NOUN PUNCT
+132	noms	قرأت لبنى رسالة بدر.	قرأت لبنى رسالة بدر .	VERB PROPN NOUN PROPN PUNCT
+133	noms	حضر طارق الحفل.	حضر طارق الحفل .	VERB PROPN NOUN PUNCT
+134	noms	سافر طارق إلى سلا.	سافر طارق إلى سلا .	VERB PROPN ADP PROPN PUNCT
+135	noms	قدم طارق من سطات.	قدم طارق من سطات .	VERB PROPN ADP PROPN PUNCT
+136	noms	طارق يقيم في سطات.	طارق يقيم في سطات .	PROPN VERB ADP PROPN PUNCT
+137	noms	شاهدت ياسمين المباراة.	شاهدت ياسمين المباراة .	VERB PROPN NOUN PUNCT
+138	noms	سافرت ياسمين إلى سلا.	سافرت ياسمين إلى سلا .	VERB PROPN ADP PROPN PUNCT
+139	noms	عادت ياسمين من سطات.	عادت ياسمين من سطات .	VERB PROPN ADP PROPN PUNCT
+140	noms	ياسمين تقيم في سطات.	ياسمين تقيم في سطات .	PROPN VERB ADP PROPN PUNCT
+141	lieux	مدينة سلا هادئة.	مدينة سلا هادئة .	NOUN PROPN ADJ PUNCT
+142	lieux	تستقبل سلا المسافرين.	تستقبل سلا المسافرين .	VERB PROPN NOUN PUNCT
+143	noms	ناقش طارق وياسمين المشروع.	ناقش طارق و ياسمين المشروع .	VERB PROPN CCONJ PROPN NOUN PUNCT
+144	noms	قرأت ياسمين رسالة طارق.	قرأت ياسمين رسالة طارق .	VERB PROPN NOUN PROPN PUNCT
+145	noms	حضر أنس المؤتمر.	حضر أنس المؤتمر .	VERB PROPN NOUN PUNCT
+146	noms	سافر أنس إلى الناظور.	سافر أنس إلى الناظور .	VERB PROPN ADP PROPN PUNCT
+147	noms	وصل أنس من العيون.	وصل أنس من العيون .	VERB PROPN ADP PROPN PUNCT
+148	noms	أنس يدرس في العيون.	أنس يدرس في العيون .	PROPN VERB ADP PROPN PUNCT
+149	noms	تابعت ليلى الحفل.	تابعت ليلى الحفل .	VERB PROPN NOUN PUNCT
+150	noms	توجهت ليلى إلى الناظور.	توجهت ليلى إلى الناظور .	VERB PROPN ADP PROPN PUNCT
+151	noms	عادت ليلى من العيون.	عادت ليلى من العيون .	VERB PROPN ADP PROPN PUNCT
+152	noms	ليلى تقيم في العيون.	ليلى تقيم في العيون .	PROPN VERB ADP PROPN PUNCT
+153	lieux	مدينة الناظور هادئة.	مدينة الناظور هادئة .	NOUN PROPN ADJ PUNCT
+154	lieux	تستقبل الناظور الزوار.	تستقبل الناظور الزوار .	VERB PROPN NOUN PUNCT
+155	noms	ناقش أنس وليلى المشروع.	ناقش أنس و ليلى المشروع .	VERB PROPN CCONJ PROPN NOUN PUNCT
+156	noms	قرأت ليلى رسالة أنس.	قرأت ليلى رسالة أنس .	VERB PROPN NOUN PROPN PUNCT
+157	noms	حضر أمين العرض.	حضر أمين العرض .	VERB PROPN NOUN PUNCT
+158	noms	ذهب أمين إلى جرادة.	ذهب أمين إلى جرادة .	VERB PROPN ADP PROPN PUNCT
+159	noms	رجع أمين من الداخلة.	رجع أمين من الداخلة .	VERB PROPN ADP PROPN PUNCT
+160	noms	أمين يقيم في الداخلة.	أمين يقيم في الداخلة .	PROPN VERB ADP PROPN PUNCT
+161	noms	تابعت نسرين العرض.	تابعت نسرين العرض .	VERB PROPN NOUN PUNCT
+162	noms	ذهبت نسرين إلى جرادة.	ذهبت نسرين إلى جرادة .	VERB PROPN ADP PROPN PUNCT
+163	noms	وصلت نسرين من الداخلة.	وصلت نسرين من الداخلة .	VERB PROPN ADP PROPN PUNCT
+164	noms	نسرين تقيم في الداخلة.	نسرين تقيم في الداخلة .	PROPN VERB ADP PROPN PUNCT
+165	lieux	مدينة جرادة كبيرة.	مدينة جرادة كبيرة .	NOUN PROPN ADJ PUNCT
+166	lieux	تستقبل جرادة الزوار.	تستقبل جرادة الزوار .	VERB PROPN NOUN PUNCT
+167	noms	ناقش أمين ونسرين المشروع.	ناقش أمين و نسرين المشروع .	VERB PROPN CCONJ PROPN NOUN PUNCT
+168	noms	قرأت نسرين رسالة أمين.	قرأت نسرين رسالة أمين .	VERB PROPN NOUN PROPN PUNCT
+169	noms	نظم كريم المباراة.	نظم كريم المباراة .	VERB PROPN NOUN PUNCT
+170	noms	توجه كريم إلى صفرو.	توجه كريم إلى صفرو .	VERB PROPN ADP PROPN PUNCT
+171	noms	وصل كريم من تزنيت.	وصل كريم من تزنيت .	VERB PROPN ADP PROPN PUNCT
+172	noms	كريم يعيش في تزنيت.	كريم يعيش في تزنيت .	PROPN VERB ADP PROPN PUNCT
+173	noms	شاهدت كوثر الندوة.	شاهدت كوثر الندوة .	VERB PROPN NOUN PUNCT
+174	noms	سافرت كوثر إلى صفرو.	سافرت كوثر إلى صفرو .	VERB PROPN ADP PROPN PUNCT
+175	noms	عادت كوثر من تزنيت.	عادت كوثر من تزنيت .	VERB PROPN ADP PROPN PUNCT
+176	noms	كوثر تدرس في تزنيت.	كوثر تدرس في تزنيت .	PROPN VERB ADP PROPN PUNCT
+177	lieux	مدينة صفرو جميلة.	مدينة صفرو جميلة .	NOUN PROPN ADJ PUNCT
+178	lieux	تستقبل صفرو المسافرين.	تستقبل صفرو المسافرين .	VERB PROPN NOUN PUNCT
+179	noms	ناقش كريم وكوثر المشروع.	ناقش كريم و كوثر المشروع .	VERB PROPN CCONJ PROPN NOUN PUNCT
+180	noms	قرأت كوثر رسالة كريم.	قرأت كوثر رسالة كريم .	VERB PROPN NOUN PROPN PUNCT
+181	noms	شاهد زكرياء الحفل.	شاهد زكرياء الحفل .	VERB PROPN NOUN PUNCT
+182	noms	انتقل زكرياء إلى القنيطرة.	انتقل زكرياء إلى القنيطرة .	VERB PROPN ADP PROPN PUNCT
+183	noms	رجع زكرياء من الصويرة.	رجع زكرياء من الصويرة .	VERB PROPN ADP PROPN PUNCT
+184	noms	زكرياء يعمل في الصويرة.	زكرياء يعمل في الصويرة .	PROPN VERB ADP PROPN PUNCT
+185	noms	نظمت زينب المؤتمر.	نظمت زينب المؤتمر .	VERB PROPN NOUN PUNCT
+186	noms	توجهت زينب إلى القنيطرة.	توجهت زينب إلى القنيطرة .	VERB PROPN ADP PROPN PUNCT
+187	noms	قدمت زينب من الصويرة.	قدمت زينب من الصويرة .	VERB PROPN ADP PROPN PUNCT
+188	noms	زينب تدرس في الصويرة.	زينب تدرس في الصويرة .	PROPN VERB ADP PROPN PUNCT
+189	lieux	مدينة القنيطرة كبيرة.	مدينة القنيطرة كبيرة .	NOUN PROPN ADJ PUNCT
+190	lieux	تستقبل القنيطرة الزوار.	تستقبل القنيطرة الزوار .	VERB PROPN NOUN PUNCT
+191	noms	ناقش زكرياء وزينب المشروع.	ناقش زكرياء و زينب المشروع .	VERB PROPN CCONJ PROPN NOUN PUNCT
+192	noms	قرأت زينب رسالة زكرياء.	قرأت زينب رسالة زكرياء .	VERB PROPN NOUN PROPN PUNCT
+193	noms	شاهد ناصر المؤتمر.	شاهد ناصر المؤتمر .	VERB PROPN NOUN PUNCT
+194	noms	ذهب ناصر إلى آسفي.	ذهب ناصر إلى آسفي .	VERB PROPN ADP PROPN PUNCT
+195	noms	قدم ناصر من خريبكة.	قدم ناصر من خريبكة .	VERB PROPN ADP PROPN PUNCT
+196	noms	ناصر يعيش في خريبكة.	ناصر يعيش في خريبكة .	PROPN VERB ADP PROPN PUNCT
+197	noms	شاهدت مها المؤتمر.	شاهدت مها المؤتمر .	VERB PROPN NOUN PUNCT
+198	noms	سافرت مها إلى آسفي.	سافرت مها إلى آسفي .	VERB PROPN ADP PROPN PUNCT
+199	noms	قدمت مها من خريبكة.	قدمت مها من خريبكة .	VERB PROPN ADP PROPN PUNCT
+200	noms	مها تقيم في خريبكة.	مها تقيم في خريبكة .	PROPN VERB ADP PROPN PUNCT
+201	lieux	مدينة آسفي هادئة.	مدينة آسفي هادئة .	NOUN PROPN ADJ PUNCT
+202	lieux	تستقبل آسفي الزوار.	تستقبل آسفي الزوار .	VERB PROPN NOUN PUNCT
+203	noms	ناقش ناصر ومها المشروع.	ناقش ناصر و مها المشروع .	VERB PROPN CCONJ PROPN NOUN PUNCT
+204	noms	قرأت مها رسالة ناصر.	قرأت مها رسالة ناصر .	VERB PROPN NOUN PROPN PUNCT
+205	noms	حضر سفيان المؤتمر.	حضر سفيان المؤتمر .	VERB PROPN NOUN PUNCT
+206	noms	انتقل سفيان إلى إفران.	انتقل سفيان إلى إفران .	VERB PROPN ADP PROPN PUNCT
+207	noms	قدم سفيان من باريس.	قدم سفيان من باريس .	VERB PROPN ADP PROPN PUNCT
+208	noms	سفيان يدرس في باريس.	سفيان يدرس في باريس .	PROPN VERB ADP PROPN PUNCT
+209	noms	حضرت سارة العرض.	حضرت سارة العرض .	VERB PROPN NOUN PUNCT
+210	noms	سافرت سارة إلى إفران.	سافرت سارة إلى إفران .	VERB PROPN ADP PROPN PUNCT
+211	noms	قدمت سارة من باريس.	قدمت سارة من باريس .	VERB PROPN ADP PROPN PUNCT
+212	noms	سارة تعيش في باريس.	سارة تعيش في باريس .	PROPN VERB ADP PROPN PUNCT
+213	lieux	مدينة إفران جميلة.	مدينة إفران جميلة .	NOUN PROPN ADJ PUNCT
+214	lieux	تستقبل إفران الوفود.	تستقبل إفران الوفود .	VERB PROPN NOUN PUNCT
+215	noms	ناقش سفيان وسارة المشروع.	ناقش سفيان و سارة المشروع .	VERB PROPN CCONJ PROPN NOUN PUNCT
+216	noms	قرأت سارة رسالة سفيان.	قرأت سارة رسالة سفيان .	VERB PROPN NOUN PROPN PUNCT
+217	noms	تابع محمود المؤتمر.	تابع محمود المؤتمر .	VERB PROPN NOUN PUNCT
+218	noms	انتقل محمود إلى سطات.	انتقل محمود إلى سطات .	VERB PROPN ADP PROPN PUNCT
+219	noms	قدم محمود من تونس.	قدم محمود من تونس .	VERB PROPN ADP PROPN PUNCT
+220	noms	محمود يعيش في تونس.	محمود يعيش في تونس .	PROPN VERB ADP PROPN PUNCT
+221	noms	تابعت سعاد المؤتمر.	تابعت سعاد المؤتمر .	VERB PROPN NOUN PUNCT
+222	noms	سافرت سعاد إلى سطات.	سافرت سعاد إلى سطات .	VERB PROPN ADP PROPN PUNCT
+223	noms	رجعت سعاد من تونس.	رجعت سعاد من تونس .	VERB PROPN ADP PROPN PUNCT
+224	noms	سعاد تقيم في تونس.	سعاد تقيم في تونس .	PROPN VERB ADP PROPN PUNCT
+225	lieux	مدينة سطات هادئة.	مدينة سطات هادئة .	NOUN PROPN ADJ PUNCT
+226	lieux	تستقبل سطات المسافرين.	تستقبل سطات المسافرين .	VERB PROPN NOUN PUNCT
+227	noms	ناقش محمود وسعاد المشروع.	ناقش محمود و سعاد المشروع .	VERB PROPN CCONJ PROPN NOUN PUNCT
+228	noms	قرأت سعاد رسالة محمود.	قرأت سعاد رسالة محمود .	VERB PROPN NOUN PROPN PUNCT
+229	noms	نظم آدم العرض.	نظم آدم العرض .	VERB PROPN NOUN PUNCT
+230	noms	ذهب آدم إلى العيون.	ذهب آدم إلى العيون .	VERB PROPN ADP PROPN PUNCT
+231	noms	وصل آدم من القاهرة.	وصل آدم من القاهرة .	VERB PROPN ADP PROPN PUNCT
+232	noms	آدم يدرس في القاهرة.	آدم يدرس في القاهرة .	PROPN VERB ADP PROPN PUNCT
+233	noms	شاهدت نور الحفل.	شاهدت نور الحفل .	VERB PROPN NOUN PUNCT
+234	noms	ذهبت نور إلى العيون.	ذهبت نور إلى العيون .	VERB PROPN ADP PROPN PUNCT
+235	noms	وصلت نور من القاهرة.	وصلت نور من القاهرة .	VERB PROPN ADP PROPN PUNCT
+236	noms	نور تعيش في القاهرة.	نور تعيش في القاهرة .	PROPN VERB ADP PROPN PUNCT
+237	lieux	مدينة العيون كبيرة.	مدينة العيون كبيرة .	NOUN PROPN ADJ PUNCT
+238	lieux	تستقبل العيون الوفود.	تستقبل العيون الوفود .	VERB PROPN NOUN PUNCT
+239	noms	ناقش آدم ونور المشروع.	ناقش آدم و نور المشروع .	VERB PROPN CCONJ PROPN NOUN PUNCT
+240	noms	قرأت نور رسالة آدم.	قرأت نور رسالة آدم .	VERB PROPN NOUN PROPN PUNCT
+241	noms	تابع إدريس المباراة.	تابع إدريس المباراة .	VERB PROPN NOUN PUNCT
+242	noms	توجه إدريس إلى الداخلة.	توجه إدريس إلى الداخلة .	VERB PROPN ADP PROPN PUNCT
+243	noms	عاد إدريس من بيروت.	عاد إدريس من بيروت .	VERB PROPN ADP PROPN PUNCT
+244	noms	إدريس يعيش في بيروت.	إدريس يعيش في بيروت .	PROPN VERB ADP PROPN PUNCT
+245	noms	حضرت ندى المباراة.	حضرت ندى المباراة .	VERB PROPN NOUN PUNCT
+246	noms	توجهت ندى إلى الداخلة.	توجهت ندى إلى الداخلة .	VERB PROPN ADP PROPN PUNCT
+247	noms	عادت ندى من بيروت.	عادت ندى من بيروت .	VERB PROPN ADP PROPN PUNCT
+248	noms	ندى تدرس في بيروت.	ندى تدرس في بيروت .	PROPN VERB ADP PROPN PUNCT
+249	lieux	مدينة الداخلة كبيرة.	مدينة الداخلة كبيرة .	NOUN PROPN ADJ PUNCT
+250	lieux	تستقبل الداخلة الوفود.	تستقبل الداخلة الوفود .	VERB PROPN NOUN PUNCT
+251	noms	ناقش إدريس وندى المشروع.	ناقش إدريس و ندى المشروع .	VERB PROPN CCONJ PROPN NOUN PUNCT
+252	noms	قرأت ندى رسالة إدريس.	قرأت ندى رسالة إدريس .	VERB PROPN NOUN PROPN PUNCT
+253	noms	شاهد إسماعيل المؤتمر.	شاهد إسماعيل المؤتمر .	VERB PROPN NOUN PUNCT
+254	noms	توجه إسماعيل إلى تزنيت.	توجه إسماعيل إلى تزنيت .	VERB PROPN ADP PROPN PUNCT
+255	noms	رجع إسماعيل من عمان.	رجع إسماعيل من عمان .	VERB PROPN ADP PROPN PUNCT
+256	noms	إسماعيل يعيش في عمان.	إسماعيل يعيش في عمان .	PROPN VERB ADP PROPN PUNCT
+257	noms	حضرت عائشة الحفل.	حضرت عائشة الحفل .	VERB PROPN NOUN PUNCT
+258	noms	توجهت عائشة إلى تزنيت.	توجهت عائشة إلى تزنيت .	VERB PROPN ADP PROPN PUNCT
+259	noms	قدمت عائشة من عمان.	قدمت عائشة من عمان .	VERB PROPN ADP PROPN PUNCT
+260	noms	عائشة تعيش في عمان.	عائشة تعيش في عمان .	PROPN VERB ADP PROPN PUNCT
+261	lieux	مدينة تزنيت مشهورة.	مدينة تزنيت مشهورة .	NOUN PROPN ADJ PUNCT
+262	lieux	تستقبل تزنيت الوفود.	تستقبل تزنيت الوفود .	VERB PROPN NOUN PUNCT
+263	noms	ناقش إسماعيل وعائشة المشروع.	ناقش إسماعيل و عائشة المشروع .	VERB PROPN CCONJ PROPN NOUN PUNCT
+264	noms	قرأت عائشة رسالة إسماعيل.	قرأت عائشة رسالة إسماعيل .	VERB PROPN NOUN PROPN PUNCT
+265	noms	تابع عثمان المؤتمر.	تابع عثمان المؤتمر .	VERB PROPN NOUN PUNCT
+266	noms	ذهب عثمان إلى الصويرة.	ذهب عثمان إلى الصويرة .	VERB PROPN ADP PROPN PUNCT
+267	noms	قدم عثمان من مدريد.	قدم عثمان من مدريد .	VERB PROPN ADP PROPN PUNCT
+268	noms	عثمان يدرس في مدريد.	عثمان يدرس في مدريد .	PROPN VERB ADP PROPN PUNCT
+269	noms	نظمت عفاف المؤتمر.	نظمت عفاف المؤتمر .	VERB PROPN NOUN PUNCT
+270	noms	انتقلت عفاف إلى الصويرة.	انتقلت عفاف إلى الصويرة .	VERB PROPN ADP PROPN PUNCT
+271	noms	عادت عفاف من مدريد.	عادت عفاف من مدريد .	VERB PROPN ADP PROPN PUNCT
+272	noms	عفاف تعيش في مدريد.	عفاف تعيش في مدريد .	PROPN VERB ADP PROPN PUNCT
+273	lieux	مدينة الصويرة كبيرة.	مدينة الصويرة كبيرة .	NOUN PROPN ADJ PUNCT
+274	lieux	تستقبل الصويرة الوفود.	تستقبل الصويرة الوفود .	VERB PROPN NOUN PUNCT
+275	noms	ناقش عثمان وعفاف المشروع.	ناقش عثمان و عفاف المشروع .	VERB PROPN CCONJ PROPN NOUN PUNCT
+276	noms	قرأت عفاف رسالة عثمان.	قرأت عفاف رسالة عثمان .	VERB PROPN NOUN PROPN PUNCT
+277	noms	حضر عزيز الحفل.	حضر عزيز الحفل .	VERB PROPN NOUN PUNCT
+278	noms	ذهب عزيز إلى خريبكة.	ذهب عزيز إلى خريبكة .	VERB PROPN ADP PROPN PUNCT
+279	noms	رجع عزيز من دبي.	رجع عزيز من دبي .	VERB PROPN ADP PROPN PUNCT
+280	noms	عزيز يدرس في دبي.	عزيز يدرس في دبي .	PROPN VERB ADP PROPN PUNCT
+281	noms	حضرت هند الحفل.	حضرت هند الحفل .	VERB PROPN NOUN PUNCT
+282	noms	انتقلت هند إلى خريبكة.	انتقلت هند إلى خريبكة .	VERB PROPN ADP PROPN PUNCT
+283	noms	عادت هند من دبي.	عادت هند من دبي .	VERB PROPN ADP PROPN PUNCT
+284	noms	هند تدرس في دبي.	هند تدرس في دبي .	PROPN VERB ADP PROPN PUNCT
+285	lieux	مدينة خريبكة مشهورة.	مدينة خريبكة مشهورة .	NOUN PROPN ADJ PUNCT
+286	lieux	تستقبل خريبكة المسافرين.	تستقبل خريبكة المسافرين .	VERB PROPN NOUN PUNCT
+287	noms	ناقش عزيز وهند المشروع.	ناقش عزيز و هند المشروع .	VERB PROPN CCONJ PROPN NOUN PUNCT
+288	noms	قرأت هند رسالة عزيز.	قرأت هند رسالة عزيز .	VERB PROPN NOUN PROPN PUNCT
+289	noms	نظم حسن المؤتمر.	نظم حسن المؤتمر .	VERB PROPN NOUN PUNCT
+290	noms	توجه حسن إلى باريس.	توجه حسن إلى باريس .	VERB PROPN ADP PROPN PUNCT
+291	noms	رجع حسن من روما.	رجع حسن من روما .	VERB PROPN ADP PROPN PUNCT
+292	noms	حسن يعيش في روما.	حسن يعيش في روما .	PROPN VERB ADP PROPN PUNCT
+293	noms	نظمت نادية الحفل.	نظمت نادية الحفل .	VERB PROPN NOUN PUNCT
+294	noms	توجهت نادية إلى باريس.	توجهت نادية إلى باريس .	VERB PROPN ADP PROPN PUNCT
+295	noms	عادت نادية من روما.	عادت نادية من روما .	VERB PROPN ADP PROPN PUNCT
+296	noms	نادية تعمل في روما.	نادية تعمل في روما .	PROPN VERB ADP PROPN PUNCT
+297	lieux	مدينة باريس جميلة.	مدينة باريس جميلة .	NOUN PROPN ADJ PUNCT
+298	lieux	تستقبل باريس الوفود.	تستقبل باريس الوفود .	VERB PROPN NOUN PUNCT
+299	noms	ناقش حسن ونادية المشروع.	ناقش حسن و نادية المشروع .	VERB PROPN CCONJ PROPN NOUN PUNCT
+300	noms	قرأت نادية رسالة حسن.	قرأت نادية رسالة حسن .	VERB PROPN NOUN PROPN PUNCT
+301	noms	حضر حاتم الحفل.	حضر حاتم الحفل .	VERB PROPN NOUN PUNCT
+302	noms	سافر حاتم إلى تونس.	سافر حاتم إلى تونس .	VERB PROPN ADP PROPN PUNCT
+303	noms	عاد حاتم من لندن.	عاد حاتم من لندن .	VERB PROPN ADP PROPN PUNCT
+304	noms	حاتم يعيش في لندن.	حاتم يعيش في لندن .	PROPN VERB ADP PROPN PUNCT
+305	noms	نظمت نوال العرض.	نظمت نوال العرض .	VERB PROPN NOUN PUNCT
+306	noms	انتقلت نوال إلى تونس.	انتقلت نوال إلى تونس .	VERB PROPN ADP PROPN PUNCT
+307	noms	عادت نوال من لندن.	عادت نوال من لندن .	VERB PROPN ADP PROPN PUNCT
+308	noms	نوال تقيم في لندن.	نوال تقيم في لندن .	PROPN VERB ADP PROPN PUNCT
+309	lieux	مدينة تونس كبيرة.	مدينة تونس كبيرة .	NOUN PROPN ADJ PUNCT
+310	lieux	تستقبل تونس المسافرين.	تستقبل تونس المسافرين .	VERB PROPN NOUN PUNCT
+311	noms	ناقش حاتم ونوال المشروع.	ناقش حاتم و نوال المشروع .	VERB PROPN CCONJ PROPN NOUN PUNCT
+312	noms	قرأت نوال رسالة حاتم.	قرأت نوال رسالة حاتم .	VERB PROPN NOUN PROPN PUNCT
+313	noms	تابع سمير الندوة.	تابع سمير الندوة .	VERB PROPN NOUN PUNCT
+314	noms	ذهب سمير إلى القاهرة.	ذهب سمير إلى القاهرة .	VERB PROPN ADP PROPN PUNCT
+315	noms	رجع سمير من دكار.	رجع سمير من دكار .	VERB PROPN ADP PROPN PUNCT
+316	noms	سمير يعيش في دكار.	سمير يعيش في دكار .	PROPN VERB ADP PROPN PUNCT
+317	noms	حضرت مروة الحفل.	حضرت مروة الحفل .	VERB PROPN NOUN PUNCT
+318	noms	ذهبت مروة إلى القاهرة.	ذهبت مروة إلى القاهرة .	VERB PROPN ADP PROPN PUNCT
+319	noms	رجعت مروة من دكار.	رجعت مروة من دكار .	VERB PROPN ADP PROPN PUNCT
+320	noms	مروة تعمل في دكار.	مروة تعمل في دكار .	PROPN VERB ADP PROPN PUNCT
+321	lieux	مدينة القاهرة جميلة.	مدينة القاهرة جميلة .	NOUN PROPN ADJ PUNCT
+322	lieux	تستقبل القاهرة السياح.	تستقبل القاهرة السياح .	VERB PROPN NOUN PUNCT
+323	noms	ناقش سمير ومروة المشروع.	ناقش سمير و مروة المشروع .	VERB PROPN CCONJ PROPN NOUN PUNCT
+324	noms	قرأت مروة رسالة سمير.	قرأت مروة رسالة سمير .	VERB PROPN NOUN PROPN PUNCT
+325	noms	حضر نبيل المؤتمر.	حضر نبيل المؤتمر .	VERB PROPN NOUN PUNCT
+326	noms	ذهب نبيل إلى بيروت.	ذهب نبيل إلى بيروت .	VERB PROPN ADP PROPN PUNCT
+327	noms	عاد نبيل من الجزائر.	عاد نبيل من الجزائر .	VERB PROPN ADP PROPN PUNCT
+328	noms	نبيل يدرس في الجزائر.	نبيل يدرس في الجزائر .	PROPN VERB ADP PROPN PUNCT
+329	noms	شاهدت ريما العرض.	شاهدت ريما العرض .	VERB PROPN NOUN PUNCT
+330	noms	انتقلت ريما إلى بيروت.	انتقلت ريما إلى بيروت .	VERB PROPN ADP PROPN PUNCT
+331	noms	وصلت ريما من الجزائر.	وصلت ريما من الجزائر .	VERB PROPN ADP PROPN PUNCT
+332	noms	ريما تدرس في الجزائر.	ريما تدرس في الجزائر .	PROPN VERB ADP PROPN PUNCT
+333	lieux	مدينة بيروت جميلة.	مدينة بيروت جميلة .	NOUN PROPN ADJ PUNCT
+334	lieux	تستقبل بيروت الوفود.	تستقبل بيروت الوفود .	VERB PROPN NOUN PUNCT
+335	noms	ناقش نبيل وريما المشروع.	ناقش نبيل و ريما المشروع .	VERB PROPN CCONJ PROPN NOUN PUNCT
+336	noms	قرأت ريما رسالة نبيل.	قرأت ريما رسالة نبيل .	VERB PROPN NOUN PROPN PUNCT
+337	noms	نظم فؤاد العرض.	نظم فؤاد العرض .	VERB PROPN NOUN PUNCT
+338	noms	سافر فؤاد إلى عمان.	سافر فؤاد إلى عمان .	VERB PROPN ADP PROPN PUNCT
+339	noms	قدم فؤاد من دمشق.	قدم فؤاد من دمشق .	VERB PROPN ADP PROPN PUNCT
+340	noms	فؤاد يعمل في دمشق.	فؤاد يعمل في دمشق .	PROPN VERB ADP PROPN PUNCT
+341	noms	شاهدت سناء الندوة.	شاهدت سناء الندوة .	VERB PROPN NOUN PUNCT
+342	noms	ذهبت سناء إلى عمان.	ذهبت سناء إلى عمان .	VERB PROPN ADP PROPN PUNCT
+343	noms	قدمت سناء من دمشق.	قدمت سناء من دمشق .	VERB PROPN ADP PROPN PUNCT
+344	noms	سناء تدرس في دمشق.	سناء تدرس في دمشق .	PROPN VERB ADP PROPN PUNCT
+345	lieux	مدينة عمان مشهورة.	مدينة عمان مشهورة .	NOUN PROPN ADJ PUNCT
+346	lieux	تستقبل عمان الزوار.	تستقبل عمان الزوار .	VERB PROPN NOUN PUNCT
+347	noms	ناقش فؤاد وسناء المشروع.	ناقش فؤاد و سناء المشروع .	VERB PROPN CCONJ PROPN NOUN PUNCT
+348	noms	قرأت سناء رسالة فؤاد.	قرأت سناء رسالة فؤاد .	VERB PROPN NOUN PROPN PUNCT
+349	noms	تابع هشام الحفل.	تابع هشام الحفل .	VERB PROPN NOUN PUNCT
+350	noms	توجه هشام إلى مدريد.	توجه هشام إلى مدريد .	VERB PROPN ADP PROPN PUNCT
+351	noms	قدم هشام من وجدة.	قدم هشام من وجدة .	VERB PROPN ADP PROPN PUNCT
+352	noms	هشام يقيم في وجدة.	هشام يقيم في وجدة .	PROPN VERB ADP PROPN PUNCT
+353	noms	تابعت ريم الندوة.	تابعت ريم الندوة .	VERB PROPN NOUN PUNCT
+354	noms	سافرت ريم إلى مدريد.	سافرت ريم إلى مدريد .	VERB PROPN ADP PROPN PUNCT
+355	noms	رجعت ريم من وجدة.	رجعت ريم من وجدة .	VERB PROPN ADP PROPN PUNCT
+356	noms	ريم تعيش في وجدة.	ريم تعيش في وجدة .	PROPN VERB ADP PROPN PUNCT
+357	lieux	مدينة مدريد كبيرة.	مدينة مدريد كبيرة .	NOUN PROPN ADJ PUNCT
+358	lieux	تستقبل مدريد الوفود.	تستقبل مدريد الوفود .	VERB PROPN NOUN PUNCT
+359	noms	ناقش هشام وريم المشروع.	ناقش هشام و ريم المشروع .	VERB PROPN CCONJ PROPN NOUN PUNCT
+360	noms	قرأت ريم رسالة هشام.	قرأت ريم رسالة هشام .	VERB PROPN NOUN PROPN PUNCT
+361	noms	حضر رامي المباراة.	حضر رامي المباراة .	VERB PROPN NOUN PUNCT
+362	noms	توجه رامي إلى دبي.	توجه رامي إلى دبي .	VERB PROPN ADP PROPN PUNCT
+363	noms	وصل رامي من بركان.	وصل رامي من بركان .	VERB PROPN ADP PROPN PUNCT
+364	noms	رامي يدرس في بركان.	رامي يدرس في بركان .	PROPN VERB ADP PROPN PUNCT
+365	noms	نظمت ضحى المؤتمر.	نظمت ضحى المؤتمر .	VERB PROPN NOUN PUNCT
+366	noms	توجهت ضحى إلى دبي.	توجهت ضحى إلى دبي .	VERB PROPN ADP PROPN PUNCT
+367	noms	قدمت ضحى من بركان.	قدمت ضحى من بركان .	VERB PROPN ADP PROPN PUNCT
+368	noms	ضحى تقيم في بركان.	ضحى تقيم في بركان .	PROPN VERB ADP PROPN PUNCT
+369	lieux	مدينة دبي جميلة.	مدينة دبي جميلة .	NOUN PROPN ADJ PUNCT
+370	lieux	تستقبل دبي المسافرين.	تستقبل دبي المسافرين .	VERB PROPN NOUN PUNCT
+371	noms	ناقش رامي وضحى المشروع.	ناقش رامي و ضحى المشروع .	VERB PROPN CCONJ PROPN NOUN PUNCT
+372	noms	قرأت ضحى رسالة رامي.	قرأت ضحى رسالة رامي .	VERB PROPN NOUN PROPN PUNCT
+373	noms	شاهد فارس الندوة.	شاهد فارس الندوة .	VERB PROPN NOUN PUNCT
+374	noms	ذهب فارس إلى روما.	ذهب فارس إلى روما .	VERB PROPN ADP PROPN PUNCT
+375	noms	عاد فارس من تاوريرت.	عاد فارس من تاوريرت .	VERB PROPN ADP PROPN PUNCT
+376	noms	فارس يدرس في تاوريرت.	فارس يدرس في تاوريرت .	PROPN VERB ADP PROPN PUNCT
+377	noms	شاهدت بشرى الحفل.	شاهدت بشرى الحفل .	VERB PROPN NOUN PUNCT
+378	noms	سافرت بشرى إلى روما.	سافرت بشرى إلى روما .	VERB PROPN ADP PROPN PUNCT
+379	noms	وصلت بشرى من تاوريرت.	وصلت بشرى من تاوريرت .	VERB PROPN ADP PROPN PUNCT
+380	noms	بشرى تقيم في تاوريرت.	بشرى تقيم في تاوريرت .	PROPN VERB ADP PROPN PUNCT
+381	lieux	مدينة روما كبيرة.	مدينة روما كبيرة .	NOUN PROPN ADJ PUNCT
+382	lieux	تستقبل روما الزوار.	تستقبل روما الزوار .	VERB PROPN NOUN PUNCT
+383	noms	ناقش فارس وبشرى المشروع.	ناقش فارس و بشرى المشروع .	VERB PROPN CCONJ PROPN NOUN PUNCT
+384	noms	قرأت بشرى رسالة فارس.	قرأت بشرى رسالة فارس .	VERB PROPN NOUN PROPN PUNCT
+385	noms	شاهد سامي الحفل.	شاهد سامي الحفل .	VERB PROPN NOUN PUNCT
+386	noms	انتقل سامي إلى لندن.	انتقل سامي إلى لندن .	VERB PROPN ADP PROPN PUNCT
+387	noms	قدم سامي من فاس.	قدم سامي من فاس .	VERB PROPN ADP PROPN PUNCT
+388	noms	سامي يدرس في فاس.	سامي يدرس في فاس .	PROPN VERB ADP PROPN PUNCT
+389	noms	تابعت سكينة الحفل.	تابعت سكينة الحفل .	VERB PROPN NOUN PUNCT
+390	noms	سافرت سكينة إلى لندن.	سافرت سكينة إلى لندن .	VERB PROPN ADP PROPN PUNCT
+391	noms	رجعت سكينة من فاس.	رجعت سكينة من فاس .	VERB PROPN ADP PROPN PUNCT
+392	noms	سكينة تعمل في فاس.	سكينة تعمل في فاس .	PROPN VERB ADP PROPN PUNCT
+393	lieux	مدينة لندن كبيرة.	مدينة لندن كبيرة .	NOUN PROPN ADJ PUNCT
+394	lieux	تستقبل لندن المسافرين.	تستقبل لندن المسافرين .	VERB PROPN NOUN PUNCT
+395	noms	ناقش سامي وسكينة المشروع.	ناقش سامي و سكينة المشروع .	VERB PROPN CCONJ PROPN NOUN PUNCT
+396	noms	قرأت سكينة رسالة سامي.	قرأت سكينة رسالة سامي .	VERB PROPN NOUN PROPN PUNCT
+397	noms	حضر سليم المؤتمر.	حضر سليم المؤتمر .	VERB PROPN NOUN PUNCT
+398	noms	انتقل سليم إلى دكار.	انتقل سليم إلى دكار .	VERB PROPN ADP PROPN PUNCT
+399	noms	رجع سليم من طنجة.	رجع سليم من طنجة .	VERB PROPN ADP PROPN PUNCT
+400	noms	سليم يقيم في طنجة.	سليم يقيم في طنجة .	PROPN VERB ADP PROPN PUNCT
+401	noms	حضرت حنان المؤتمر.	حضرت حنان المؤتمر .	VERB PROPN NOUN PUNCT
+402	noms	سافرت حنان إلى دكار.	سافرت حنان إلى دكار .	VERB PROPN ADP PROPN PUNCT
+403	noms	قدمت حنان من طنجة.	قدمت حنان من طنجة .	VERB PROPN ADP PROPN PUNCT
+404	noms	حنان تقيم في طنجة.	حنان تقيم في طنجة .	PROPN VERB ADP PROPN PUNCT
+405	lieux	مدينة دكار مشهورة.	مدينة دكار مشهورة .	NOUN PROPN ADJ PUNCT
+406	lieux	تستقبل دكار الزوار.	تستقبل دكار الزوار .	VERB PROPN NOUN PUNCT
+407	noms	ناقش سليم وحنان المشروع.	ناقش سليم و حنان المشروع .	VERB PROPN CCONJ PROPN NOUN PUNCT
+408	noms	قرأت حنان رسالة سليم.	قرأت حنان رسالة سليم .	VERB PROPN NOUN PROPN PUNCT
+409	noms	تابع إياد المباراة.	تابع إياد المباراة .	VERB PROPN NOUN PUNCT
+410	noms	ذهب إياد إلى الجزائر.	ذهب إياد إلى الجزائر .	VERB PROPN ADP PROPN PUNCT
+411	noms	قدم إياد من تطوان.	قدم إياد من تطوان .	VERB PROPN ADP PROPN PUNCT
+412	noms	إياد يقيم في تطوان.	إياد يقيم في تطوان .	PROPN VERB ADP PROPN PUNCT
+413	noms	تابعت لمياء الندوة.	تابعت لمياء الندوة .	VERB PROPN NOUN PUNCT
+414	noms	توجهت لمياء إلى الجزائر.	توجهت لمياء إلى الجزائر .	VERB PROPN ADP PROPN PUNCT
+415	noms	عادت لمياء من تطوان.	عادت لمياء من تطوان .	VERB PROPN ADP PROPN PUNCT
+416	noms	لمياء تدرس في تطوان.	لمياء تدرس في تطوان .	PROPN VERB ADP PROPN PUNCT
+417	lieux	مدينة الجزائر جميلة.	مدينة الجزائر جميلة .	NOUN PROPN ADJ PUNCT
+418	lieux	تستقبل الجزائر السياح.	تستقبل الجزائر السياح .	VERB PROPN NOUN PUNCT
+419	noms	ناقش إياد ولمياء المشروع.	ناقش إياد و لمياء المشروع .	VERB PROPN CCONJ PROPN NOUN PUNCT
+420	noms	قرأت لمياء رسالة إياد.	قرأت لمياء رسالة إياد .	VERB PROPN NOUN PROPN PUNCT
+421	noms	حضر أيوب الحفل.	حضر أيوب الحفل .	VERB PROPN NOUN PUNCT
+422	noms	ذهب أيوب إلى دمشق.	ذهب أيوب إلى دمشق .	VERB PROPN ADP PROPN PUNCT
+423	noms	رجع أيوب من شفشاون.	رجع أيوب من شفشاون .	VERB PROPN ADP PROPN PUNCT
+424	noms	أيوب يقيم في شفشاون.	أيوب يقيم في شفشاون .	PROPN VERB ADP PROPN PUNCT
+425	noms	حضرت صفاء المؤتمر.	حضرت صفاء المؤتمر .	VERB PROPN NOUN PUNCT
+426	noms	انتقلت صفاء إلى دمشق.	انتقلت صفاء إلى دمشق .	VERB PROPN ADP PROPN PUNCT
+427	noms	رجعت صفاء من شفشاون.	رجعت صفاء من شفشاون .	VERB PROPN ADP PROPN PUNCT
+428	noms	صفاء تعمل في شفشاون.	صفاء تعمل في شفشاون .	PROPN VERB ADP PROPN PUNCT
+429	lieux	مدينة دمشق هادئة.	مدينة دمشق هادئة .	NOUN PROPN ADJ PUNCT
+430	lieux	تستقبل دمشق الزوار.	تستقبل دمشق الزوار .	VERB PROPN NOUN PUNCT
+431	noms	ناقش أيوب وصفاء المشروع.	ناقش أيوب و صفاء المشروع .	VERB PROPN CCONJ PROPN NOUN PUNCT
+432	noms	قرأت صفاء رسالة أيوب.	قرأت صفاء رسالة أيوب .	VERB PROPN NOUN PROPN PUNCT
+433	verbes	كتب التلميذ الجملة.	كتب التلميذ الجملة .	VERB NOUN NOUN PUNCT
+434	verbes	قد كتب التلميذ الجملة.	قد كتب التلميذ الجملة .	PART VERB NOUN NOUN PUNCT
+435	verbes	كتب التلميذ القصة.	كتب التلميذ القصة .	VERB NOUN NOUN PUNCT
+436	verbes	قد كتب التلميذ القصة.	قد كتب التلميذ القصة .	PART VERB NOUN NOUN PUNCT
+437	verbes	كتب التلميذ الرسالة.	كتب التلميذ الرسالة .	VERB NOUN NOUN PUNCT
+438	verbes	قد كتب التلميذ الرسالة.	قد كتب التلميذ الرسالة .	PART VERB NOUN NOUN PUNCT
+439	noms_communs	كتب الطب مفيدة.	كتب الطب مفيدة .	NOUN NOUN ADJ PUNCT
+440	noms_communs	كتب الطب مفيدة جدا.	كتب الطب مفيدة جدا .	NOUN NOUN ADJ ADV PUNCT
+441	noms_communs	كتب الأدب مفيدة.	كتب الأدب مفيدة .	NOUN NOUN ADJ PUNCT
+442	noms_communs	كتب الأدب مفيدة جدا.	كتب الأدب مفيدة جدا .	NOUN NOUN ADJ ADV PUNCT
+443	noms_communs	كتب الرياضيات مفيدة.	كتب الرياضيات مفيدة .	NOUN NOUN ADJ PUNCT
+444	noms_communs	كتب الرياضيات مفيدة جدا.	كتب الرياضيات مفيدة جدا .	NOUN NOUN ADJ ADV PUNCT
+445	verbes	درس الشاب الفلسفة.	درس الشاب الفلسفة .	VERB NOUN NOUN PUNCT
+446	verbes	قد درس الشاب الفلسفة.	قد درس الشاب الفلسفة .	PART VERB NOUN NOUN PUNCT
+447	verbes	درس الشاب الكيمياء.	درس الشاب الكيمياء .	VERB NOUN NOUN PUNCT
+448	verbes	قد درس الشاب الكيمياء.	قد درس الشاب الكيمياء .	PART VERB NOUN NOUN PUNCT
+449	verbes	درس الشاب الفيزياء.	درس الشاب الفيزياء .	VERB NOUN NOUN PUNCT
+450	verbes	قد درس الشاب الفيزياء.	قد درس الشاب الفيزياء .	PART VERB NOUN NOUN PUNCT
+451	noms_communs	درس الحساب ممتع.	درس الحساب ممتع .	NOUN NOUN ADJ PUNCT
+452	noms_communs	درس الحساب ممتع جدا.	درس الحساب ممتع جدا .	NOUN NOUN ADJ ADV PUNCT
+453	noms_communs	درس النحو ممتع.	درس النحو ممتع .	NOUN NOUN ADJ PUNCT
+454	noms_communs	درس النحو ممتع جدا.	درس النحو ممتع جدا .	NOUN NOUN ADJ ADV PUNCT
+455	noms_communs	درس التاريخ ممتع.	درس التاريخ ممتع .	NOUN NOUN ADJ PUNCT
+456	noms_communs	درس التاريخ ممتع جدا.	درس التاريخ ممتع جدا .	NOUN NOUN ADJ ADV PUNCT
+457	verbes	فتح البواب المخزن.	فتح البواب المخزن .	VERB NOUN NOUN PUNCT
+458	verbes	قد فتح البواب المخزن.	قد فتح البواب المخزن .	PART VERB NOUN NOUN PUNCT
+459	verbes	فتح البواب المكتب.	فتح البواب المكتب .	VERB NOUN NOUN PUNCT
+460	verbes	قد فتح البواب المكتب.	قد فتح البواب المكتب .	PART VERB NOUN NOUN PUNCT
+461	verbes	فتح البواب المرآب.	فتح البواب المرآب .	VERB NOUN NOUN PUNCT
+462	verbes	قد فتح البواب المرآب.	قد فتح البواب المرآب .	PART VERB NOUN NOUN PUNCT
+463	noms_communs	فتح المتحف ممكن.	فتح المتحف ممكن .	NOUN NOUN ADJ PUNCT
+464	noms_communs	فتح المتحف ممكن جدا.	فتح المتحف ممكن جدا .	NOUN NOUN ADJ ADV PUNCT
+465	noms_communs	فتح الصندوق ممكن.	فتح الصندوق ممكن .	NOUN NOUN ADJ PUNCT
+466	noms_communs	فتح الصندوق ممكن جدا.	فتح الصندوق ممكن جدا .	NOUN NOUN ADJ ADV PUNCT
+467	noms_communs	فتح الباب ممكن.	فتح الباب ممكن .	NOUN NOUN ADJ PUNCT
+468	noms_communs	فتح الباب ممكن جدا.	فتح الباب ممكن جدا .	NOUN NOUN ADJ ADV PUNCT
+469	verbes	طلب العميل المساعدة.	طلب العميل المساعدة .	VERB NOUN NOUN PUNCT
+470	verbes	قد طلب العميل المساعدة.	قد طلب العميل المساعدة .	PART VERB NOUN NOUN PUNCT
+471	verbes	طلب العميل الفاتورة.	طلب العميل الفاتورة .	VERB NOUN NOUN PUNCT
+472	verbes	قد طلب العميل الفاتورة.	قد طلب العميل الفاتورة .	PART VERB NOUN NOUN PUNCT
+473	verbes	طلب العميل القائمة.	طلب العميل القائمة .	VERB NOUN NOUN PUNCT
+474	verbes	قد طلب العميل القائمة.	قد طلب العميل القائمة .	PART VERB NOUN NOUN PUNCT
+475	noms_communs	طلب التمويل مقبول.	طلب التمويل مقبول .	NOUN NOUN ADJ PUNCT
+476	noms_communs	طلب التمويل مقبول جدا.	طلب التمويل مقبول جدا .	NOUN NOUN ADJ ADV PUNCT
+477	noms_communs	طلب الدعم مقبول.	طلب الدعم مقبول .	NOUN NOUN ADJ PUNCT
+478	noms_communs	طلب الدعم مقبول جدا.	طلب الدعم مقبول جدا .	NOUN NOUN ADJ ADV PUNCT
+479	noms_communs	طلب القبول مقبول.	طلب القبول مقبول .	NOUN NOUN ADJ PUNCT
+480	noms_communs	طلب القبول مقبول جدا.	طلب القبول مقبول جدا .	NOUN NOUN ADJ ADV PUNCT
+481	verbes	نقل العامل الأثاث.	نقل العامل الأثاث .	VERB NOUN NOUN PUNCT
+482	verbes	قد نقل العامل الأثاث.	قد نقل العامل الأثاث .	PART VERB NOUN NOUN PUNCT
+483	verbes	نقل العامل البضاعة.	نقل العامل البضاعة .	VERB NOUN NOUN PUNCT
+484	verbes	قد نقل العامل البضاعة.	قد نقل العامل البضاعة .	PART VERB NOUN NOUN PUNCT
+485	verbes	نقل العامل الصناديق.	نقل العامل الصناديق .	VERB NOUN NOUN PUNCT
+486	verbes	قد نقل العامل الصناديق.	قد نقل العامل الصناديق .	PART VERB NOUN NOUN PUNCT
+487	noms_communs	نقل النفايات ضروري.	نقل النفايات ضروري .	NOUN NOUN ADJ PUNCT
+488	noms_communs	نقل النفايات ضروري جدا.	نقل النفايات ضروري جدا .	NOUN NOUN ADJ ADV PUNCT
+489	noms_communs	نقل المعدات ضروري.	نقل المعدات ضروري .	NOUN NOUN ADJ PUNCT
+490	noms_communs	نقل المعدات ضروري جدا.	نقل المعدات ضروري جدا .	NOUN NOUN ADJ ADV PUNCT
+491	noms_communs	نقل المياه ضروري.	نقل المياه ضروري .	NOUN NOUN ADJ PUNCT
+492	noms_communs	نقل المياه ضروري جدا.	نقل المياه ضروري جدا .	NOUN NOUN ADJ ADV PUNCT
+493	verbes	حمل الحمال السلة.	حمل الحمال السلة .	VERB NOUN NOUN PUNCT
+494	verbes	قد حمل الحمال السلة.	قد حمل الحمال السلة .	PART VERB NOUN NOUN PUNCT
+495	verbes	حمل الحمال الحقيبة.	حمل الحمال الحقيبة .	VERB NOUN NOUN PUNCT
+496	verbes	قد حمل الحمال الحقيبة.	قد حمل الحمال الحقيبة .	PART VERB NOUN NOUN PUNCT
+497	verbes	حمل الحمال الطرود.	حمل الحمال الطرود .	VERB NOUN NOUN PUNCT
+498	verbes	قد حمل الحمال الطرود.	قد حمل الحمال الطرود .	PART VERB NOUN NOUN PUNCT
+499	noms_communs	حمل الحقائب متعب.	حمل الحقائب متعب .	NOUN NOUN ADJ PUNCT
+500	noms_communs	حمل الحقائب متعب جدا.	حمل الحقائب متعب جدا .	NOUN NOUN ADJ ADV PUNCT
+501	noms_communs	حمل الصندوق متعب.	حمل الصندوق متعب .	NOUN NOUN ADJ PUNCT
+502	noms_communs	حمل الصندوق متعب جدا.	حمل الصندوق متعب جدا .	NOUN NOUN ADJ ADV PUNCT
+503	noms_communs	حمل البضاعة متعب.	حمل البضاعة متعب .	NOUN NOUN ADJ PUNCT
+504	noms_communs	حمل البضاعة متعب جدا.	حمل البضاعة متعب جدا .	NOUN NOUN ADJ ADV PUNCT
+505	verbes	شرب الصغير الحليب.	شرب الصغير الحليب .	VERB NOUN NOUN PUNCT
+506	verbes	قد شرب الصغير الحليب.	قد شرب الصغير الحليب .	PART VERB NOUN NOUN PUNCT
+507	verbes	شرب الصغير العصير.	شرب الصغير العصير .	VERB NOUN NOUN PUNCT
+508	verbes	قد شرب الصغير العصير.	قد شرب الصغير العصير .	PART VERB NOUN NOUN PUNCT
+509	verbes	شرب الصغير الماء.	شرب الصغير الماء .	VERB NOUN NOUN PUNCT
+510	verbes	قد شرب الصغير الماء.	قد شرب الصغير الماء .	PART VERB NOUN NOUN PUNCT
+511	noms_communs	شرب الماء مفيد.	شرب الماء مفيد .	NOUN NOUN ADJ PUNCT
+512	noms_communs	شرب الماء مفيد جدا.	شرب الماء مفيد جدا .	NOUN NOUN ADJ ADV PUNCT
+513	noms_communs	شرب العصير مفيد.	شرب العصير مفيد .	NOUN NOUN ADJ PUNCT
+514	noms_communs	شرب العصير مفيد جدا.	شرب العصير مفيد جدا .	NOUN NOUN ADJ ADV PUNCT
+515	noms_communs	شرب الحليب مفيد.	شرب الحليب مفيد .	NOUN NOUN ADJ PUNCT
+516	noms_communs	شرب الحليب مفيد جدا.	شرب الحليب مفيد جدا .	NOUN NOUN ADJ ADV PUNCT
+517	verbes	رسم التلميذ القمر.	رسم التلميذ القمر .	VERB NOUN NOUN PUNCT
+518	verbes	قد رسم التلميذ القمر.	قد رسم التلميذ القمر .	PART VERB NOUN NOUN PUNCT
+519	verbes	رسم التلميذ البيت.	رسم التلميذ البيت .	VERB NOUN NOUN PUNCT
+520	verbes	قد رسم التلميذ البيت.	قد رسم التلميذ البيت .	PART VERB NOUN NOUN PUNCT
+521	verbes	رسم التلميذ الزهرة.	رسم التلميذ الزهرة .	VERB NOUN NOUN PUNCT
+522	verbes	قد رسم التلميذ الزهرة.	قد رسم التلميذ الزهرة .	PART VERB NOUN NOUN PUNCT
+523	noms_communs	رسم الوجه سهل.	رسم الوجه سهل .	NOUN NOUN ADJ PUNCT
+524	noms_communs	رسم الوجه سهل جدا.	رسم الوجه سهل جدا .	NOUN NOUN ADJ ADV PUNCT
+525	noms_communs	رسم المنزل سهل.	رسم المنزل سهل .	NOUN NOUN ADJ PUNCT
+526	noms_communs	رسم المنزل سهل جدا.	رسم المنزل سهل جدا .	NOUN NOUN ADJ ADV PUNCT
+527	noms_communs	رسم الدائرة سهل.	رسم الدائرة سهل .	NOUN NOUN ADJ PUNCT
+528	noms_communs	رسم الدائرة سهل جدا.	رسم الدائرة سهل جدا .	NOUN NOUN ADJ ADV PUNCT
+529	verbes	نشر المحرر الخبر.	نشر المحرر الخبر .	VERB NOUN NOUN PUNCT
+530	verbes	قد نشر المحرر الخبر.	قد نشر المحرر الخبر .	PART VERB NOUN NOUN PUNCT
+531	verbes	نشر المحرر البيان.	نشر المحرر البيان .	VERB NOUN NOUN PUNCT
+532	verbes	قد نشر المحرر البيان.	قد نشر المحرر البيان .	PART VERB NOUN NOUN PUNCT
+533	verbes	نشر المحرر المقال.	نشر المحرر المقال .	VERB NOUN NOUN PUNCT
+534	verbes	قد نشر المحرر المقال.	قد نشر المحرر المقال .	PART VERB NOUN NOUN PUNCT
+535	noms_communs	نشر الخبر محظور جدا.	نشر الخبر محظور جدا .	NOUN NOUN ADJ ADV PUNCT
+536	noms_communs	نشر البيان محظور.	نشر البيان محظور .	NOUN NOUN ADJ PUNCT
+537	noms_communs	نشر البيان محظور جدا.	نشر البيان محظور جدا .	NOUN NOUN ADJ ADV PUNCT
+538	noms_communs	نشر الصور محظور.	نشر الصور محظور .	NOUN NOUN ADJ PUNCT
+539	noms_communs	نشر الصور محظور جدا.	نشر الصور محظور جدا .	NOUN NOUN ADJ ADV PUNCT
+540	verbes	جمع الباحث العينات.	جمع الباحث العينات .	VERB NOUN NOUN PUNCT
+541	verbes	قد جمع الباحث العينات.	قد جمع الباحث العينات .	PART VERB NOUN NOUN PUNCT
+542	verbes	جمع الباحث الوثائق.	جمع الباحث الوثائق .	VERB NOUN NOUN PUNCT
+543	verbes	قد جمع الباحث الوثائق.	قد جمع الباحث الوثائق .	PART VERB NOUN NOUN PUNCT
+544	verbes	جمع الباحث المعلومات.	جمع الباحث المعلومات .	VERB NOUN NOUN PUNCT
+545	verbes	قد جمع الباحث المعلومات.	قد جمع الباحث المعلومات .	PART VERB NOUN NOUN PUNCT
+546	noms_communs	جمع التبرعات ضروري.	جمع التبرعات ضروري .	NOUN NOUN ADJ PUNCT
+547	noms_communs	جمع التبرعات ضروري جدا.	جمع التبرعات ضروري جدا .	NOUN NOUN ADJ ADV PUNCT
+548	noms_communs	جمع الأوراق ضروري.	جمع الأوراق ضروري .	NOUN NOUN ADJ PUNCT
+549	noms_communs	جمع الأوراق ضروري جدا.	جمع الأوراق ضروري جدا .	NOUN NOUN ADJ ADV PUNCT
+550	noms_communs	جمع البيانات ضروري.	جمع البيانات ضروري .	NOUN NOUN ADJ PUNCT
+551	noms_communs	جمع البيانات ضروري جدا.	جمع البيانات ضروري جدا .	NOUN NOUN ADJ ADV PUNCT
+552	verbes	عرض البائع البضاعة.	عرض البائع البضاعة .	VERB NOUN NOUN PUNCT
+553	verbes	قد عرض البائع البضاعة.	قد عرض البائع البضاعة .	PART VERB NOUN NOUN PUNCT
+554	verbes	عرض البائع السلع.	عرض البائع السلع .	VERB NOUN NOUN PUNCT
+555	verbes	قد عرض البائع السلع.	قد عرض البائع السلع .	PART VERB NOUN NOUN PUNCT
+556	verbes	عرض البائع الأثاث.	عرض البائع الأثاث .	VERB NOUN NOUN PUNCT
+557	verbes	قد عرض البائع الأثاث.	قد عرض البائع الأثاث .	PART VERB NOUN NOUN PUNCT
+558	noms_communs	عرض المنتجات مسموح.	عرض المنتجات مسموح .	NOUN NOUN ADJ PUNCT
+559	noms_communs	عرض المنتجات مسموح جدا.	عرض المنتجات مسموح جدا .	NOUN NOUN ADJ ADV PUNCT
+560	noms_communs	عرض الأفلام مسموح.	عرض الأفلام مسموح .	NOUN NOUN ADJ PUNCT
+561	noms_communs	عرض الأفلام مسموح جدا.	عرض الأفلام مسموح جدا .	NOUN NOUN ADJ ADV PUNCT
+562	noms_communs	عرض الصور مسموح.	عرض الصور مسموح .	NOUN NOUN ADJ PUNCT
+563	noms_communs	عرض الصور مسموح جدا.	عرض الصور مسموح جدا .	NOUN NOUN ADJ ADV PUNCT
+564	verbes	صنع الحرفي الكرسي.	صنع الحرفي الكرسي .	VERB NOUN NOUN PUNCT
+565	verbes	قد صنع الحرفي الكرسي.	قد صنع الحرفي الكرسي .	PART VERB NOUN NOUN PUNCT
+566	verbes	صنع الحرفي الطاولة.	صنع الحرفي الطاولة .	VERB NOUN NOUN PUNCT
+567	verbes	قد صنع الحرفي الطاولة.	قد صنع الحرفي الطاولة .	PART VERB NOUN NOUN PUNCT
+568	verbes	صنع الحرفي الصندوق.	صنع الحرفي الصندوق .	VERB NOUN NOUN PUNCT
+569	verbes	قد صنع الحرفي الصندوق.	قد صنع الحرفي الصندوق .	PART VERB NOUN NOUN PUNCT
+570	noms_communs	صنع الأثاث صعب.	صنع الأثاث صعب .	NOUN NOUN ADJ PUNCT
+571	noms_communs	صنع الأثاث صعب جدا.	صنع الأثاث صعب جدا .	NOUN NOUN ADJ ADV PUNCT
+572	noms_communs	صنع الزجاج صعب.	صنع الزجاج صعب .	NOUN NOUN ADJ PUNCT
+573	noms_communs	صنع الزجاج صعب جدا.	صنع الزجاج صعب جدا .	NOUN NOUN ADJ ADV PUNCT
+574	noms_communs	صنع الخبز صعب.	صنع الخبز صعب .	NOUN NOUN ADJ PUNCT
+575	noms_communs	صنع الخبز صعب جدا.	صنع الخبز صعب جدا .	NOUN NOUN ADJ ADV PUNCT
+576	verbes	سجل المهاجم الهدف.	سجل المهاجم الهدف .	VERB NOUN NOUN PUNCT
+577	verbes	قد سجل المهاجم الهدف.	قد سجل المهاجم الهدف .	PART VERB NOUN NOUN PUNCT
+578	verbes	سجل المهاجم النقطة.	سجل المهاجم النقطة .	VERB NOUN NOUN PUNCT
+579	verbes	قد سجل المهاجم النقطة.	قد سجل المهاجم النقطة .	PART VERB NOUN NOUN PUNCT
+580	verbes	سجل المهاجم الإصابة.	سجل المهاجم الإصابة .	VERB NOUN NOUN PUNCT
+581	verbes	قد سجل المهاجم الإصابة.	قد سجل المهاجم الإصابة .	PART VERB NOUN NOUN PUNCT
+582	noms_communs	سجل المبيعات متاح.	سجل المبيعات متاح .	NOUN NOUN ADJ PUNCT
+583	noms_communs	سجل المبيعات متاح جدا.	سجل المبيعات متاح جدا .	NOUN NOUN ADJ ADV PUNCT
+584	noms_communs	سجل الزوار متاح.	سجل الزوار متاح .	NOUN NOUN ADJ PUNCT
+585	noms_communs	سجل الزوار متاح جدا.	سجل الزوار متاح جدا .	NOUN NOUN ADJ ADV PUNCT
+586	noms_communs	سجل الحضور متاح.	سجل الحضور متاح .	NOUN NOUN ADJ PUNCT
+587	noms_communs	سجل الحضور متاح جدا.	سجل الحضور متاح جدا .	NOUN NOUN ADJ ADV PUNCT
+588	verbes	شرح المعلم المثال.	شرح المعلم المثال .	VERB NOUN NOUN PUNCT
+589	verbes	قد شرح المعلم المثال.	قد شرح المعلم المثال .	PART VERB NOUN NOUN PUNCT
+590	verbes	شرح المعلم القاعدة.	شرح المعلم القاعدة .	VERB NOUN NOUN PUNCT
+591	verbes	قد شرح المعلم القاعدة.	قد شرح المعلم القاعدة .	PART VERB NOUN NOUN PUNCT
+592	verbes	شرح المعلم السؤال.	شرح المعلم السؤال .	VERB NOUN NOUN PUNCT
+593	verbes	قد شرح المعلم السؤال.	قد شرح المعلم السؤال .	PART VERB NOUN NOUN PUNCT
+594	noms_communs	شرح الدرس بسيط.	شرح الدرس بسيط .	NOUN NOUN ADJ PUNCT
+595	noms_communs	شرح الدرس بسيط جدا.	شرح الدرس بسيط جدا .	NOUN NOUN ADJ ADV PUNCT
+596	noms_communs	شرح المسألة بسيط.	شرح المسألة بسيط .	NOUN NOUN ADJ PUNCT
+597	noms_communs	شرح المسألة بسيط جدا.	شرح المسألة بسيط جدا .	NOUN NOUN ADJ ADV PUNCT
+598	noms_communs	شرح التمرين بسيط.	شرح التمرين بسيط .	NOUN NOUN ADJ PUNCT
+599	noms_communs	شرح التمرين بسيط جدا.	شرح التمرين بسيط جدا .	NOUN NOUN ADJ ADV PUNCT
+600	verbes	رفع الطفل العلم.	رفع الطفل العلم .	VERB NOUN NOUN PUNCT
+601	verbes	قد رفع الطفل العلم.	قد رفع الطفل العلم .	PART VERB NOUN NOUN PUNCT
+602	verbes	رفع الطفل الكأس.	رفع الطفل الكأس .	VERB NOUN NOUN PUNCT
+603	verbes	قد رفع الطفل الكأس.	قد رفع الطفل الكأس .	PART VERB NOUN NOUN PUNCT
+604	verbes	رفع الطفل الرأس.	رفع الطفل الرأس .	VERB NOUN NOUN PUNCT
+605	verbes	قد رفع الطفل الرأس.	قد رفع الطفل الرأس .	PART VERB NOUN NOUN PUNCT
+606	noms_communs	رفع الصوت ممنوع.	رفع الصوت ممنوع .	NOUN NOUN ADJ PUNCT
+607	noms_communs	رفع الصوت ممنوع جدا.	رفع الصوت ممنوع جدا .	NOUN NOUN ADJ ADV PUNCT
+608	noms_communs	رفع الراية ممنوع.	رفع الراية ممنوع .	NOUN NOUN ADJ PUNCT
+609	noms_communs	رفع الراية ممنوع جدا.	رفع الراية ممنوع جدا .	NOUN NOUN ADJ ADV PUNCT
+610	noms_communs	رفع السعر ممنوع.	رفع السعر ممنوع .	NOUN NOUN ADJ PUNCT
+611	noms_communs	رفع السعر ممنوع جدا.	رفع السعر ممنوع جدا .	NOUN NOUN ADJ ADV PUNCT
+612	verbes	قطع الفلاح الحبل.	قطع الفلاح الحبل .	VERB NOUN NOUN PUNCT
+613	verbes	قد قطع الفلاح الحبل.	قد قطع الفلاح الحبل .	PART VERB NOUN NOUN PUNCT
+614	verbes	قطع الفلاح الغصن.	قطع الفلاح الغصن .	VERB NOUN NOUN PUNCT
+615	verbes	قد قطع الفلاح الغصن.	قد قطع الفلاح الغصن .	PART VERB NOUN NOUN PUNCT
+616	verbes	قطع الفلاح الخشب.	قطع الفلاح الخشب .	VERB NOUN NOUN PUNCT
+617	verbes	قد قطع الفلاح الخشب.	قد قطع الفلاح الخشب .	PART VERB NOUN NOUN PUNCT
+618	noms_communs	قطع الطريق خطير.	قطع الطريق خطير .	NOUN NOUN ADJ PUNCT
+619	noms_communs	قطع الطريق خطير جدا.	قطع الطريق خطير جدا .	NOUN NOUN ADJ ADV PUNCT
+620	noms_communs	قطع الشجر خطير.	قطع الشجر خطير .	NOUN NOUN ADJ PUNCT
+621	noms_communs	قطع الشجر خطير جدا.	قطع الشجر خطير جدا .	NOUN NOUN ADJ ADV PUNCT
+622	noms_communs	قطع الحبل خطير.	قطع الحبل خطير .	NOUN NOUN ADJ PUNCT
+623	noms_communs	قطع الحبل خطير جدا.	قطع الحبل خطير جدا .	NOUN NOUN ADJ ADV PUNCT
+624	verbes	عقد الرئيس الاجتماع.	عقد الرئيس الاجتماع .	VERB NOUN NOUN PUNCT
+625	verbes	قد عقد الرئيس الاجتماع.	قد عقد الرئيس الاجتماع .	PART VERB NOUN NOUN PUNCT
+626	verbes	عقد الرئيس اللقاء.	عقد الرئيس اللقاء .	VERB NOUN NOUN PUNCT
+627	verbes	قد عقد الرئيس اللقاء.	قد عقد الرئيس اللقاء .	PART VERB NOUN NOUN PUNCT
+628	verbes	عقد الرئيس المؤتمر.	عقد الرئيس المؤتمر .	VERB NOUN NOUN PUNCT
+629	verbes	قد عقد الرئيس المؤتمر.	قد عقد الرئيس المؤتمر .	PART VERB NOUN NOUN PUNCT
+630	noms_communs	عقد البيع جاهز.	عقد البيع جاهز .	NOUN NOUN ADJ PUNCT
+631	noms_communs	عقد البيع جاهز جدا.	عقد البيع جاهز جدا .	NOUN NOUN ADJ ADV PUNCT
+632	noms_communs	عقد الزواج جاهز.	عقد الزواج جاهز .	NOUN NOUN ADJ PUNCT
+633	noms_communs	عقد الزواج جاهز جدا.	عقد الزواج جاهز جدا .	NOUN NOUN ADJ ADV PUNCT
+634	noms_communs	عقد العمل جاهز.	عقد العمل جاهز .	NOUN NOUN ADJ PUNCT
+635	noms_communs	عقد العمل جاهز جدا.	عقد العمل جاهز جدا .	NOUN NOUN ADJ ADV PUNCT
+636	verbes	وصف الطبيب الدواء.	وصف الطبيب الدواء .	VERB NOUN NOUN PUNCT
+637	verbes	قد وصف الطبيب الدواء.	قد وصف الطبيب الدواء .	PART VERB NOUN NOUN PUNCT
+638	verbes	وصف الطبيب العلاج.	وصف الطبيب العلاج .	VERB NOUN NOUN PUNCT
+639	verbes	قد وصف الطبيب العلاج.	قد وصف الطبيب العلاج .	PART VERB NOUN NOUN PUNCT
+640	verbes	وصف الطبيب الحالة.	وصف الطبيب الحالة .	VERB NOUN NOUN PUNCT
+641	verbes	قد وصف الطبيب الحالة.	قد وصف الطبيب الحالة .	PART VERB NOUN NOUN PUNCT
+642	noms_communs	وصف المرض واضح.	وصف المرض واضح .	NOUN NOUN ADJ PUNCT
+643	noms_communs	وصف المرض واضح جدا.	وصف المرض واضح جدا .	NOUN NOUN ADJ ADV PUNCT
+644	noms_communs	وصف المشكلة واضح.	وصف المشكلة واضح .	NOUN NOUN ADJ PUNCT
+645	noms_communs	وصف المشكلة واضح جدا.	وصف المشكلة واضح جدا .	NOUN NOUN ADJ ADV PUNCT
+646	noms_communs	وصف الحالة واضح.	وصف الحالة واضح .	NOUN NOUN ADJ PUNCT
+647	noms_communs	وصف الحالة واضح جدا.	وصف الحالة واضح جدا .	NOUN NOUN ADJ ADV PUNCT
+648	verbes	غسل الفتى الملابس.	غسل الفتى الملابس .	VERB NOUN NOUN PUNCT
+649	verbes	قد غسل الفتى الملابس.	قد غسل الفتى الملابس .	PART VERB NOUN NOUN PUNCT
+650	verbes	غسل الفتى الأواني.	غسل الفتى الأواني .	VERB NOUN NOUN PUNCT
+651	verbes	قد غسل الفتى الأواني.	قد غسل الفتى الأواني .	PART VERB NOUN NOUN PUNCT
+652	verbes	غسل الفتى الصحون.	غسل الفتى الصحون .	VERB NOUN NOUN PUNCT
+653	verbes	قد غسل الفتى الصحون.	قد غسل الفتى الصحون .	PART VERB NOUN NOUN PUNCT
+654	noms_communs	غسل الفواكه ضروري.	غسل الفواكه ضروري .	NOUN NOUN ADJ PUNCT
+655	noms_communs	غسل الفواكه ضروري جدا.	غسل الفواكه ضروري جدا .	NOUN NOUN ADJ ADV PUNCT
+656	noms_communs	غسل الخضار ضروري.	غسل الخضار ضروري .	NOUN NOUN ADJ PUNCT
+657	noms_communs	غسل الخضار ضروري جدا.	غسل الخضار ضروري جدا .	NOUN NOUN ADJ ADV PUNCT
+658	noms_communs	غسل اليدين ضروري.	غسل اليدين ضروري .	NOUN NOUN ADJ PUNCT
+659	noms_communs	غسل اليدين ضروري جدا.	غسل اليدين ضروري جدا .	NOUN NOUN ADJ ADV PUNCT
+660	verbes	حفظ القارئ الآية.	حفظ القارئ الآية .	VERB NOUN NOUN PUNCT
+661	verbes	قد حفظ القارئ الآية.	قد حفظ القارئ الآية .	PART VERB NOUN NOUN PUNCT
+662	verbes	حفظ القارئ القصيدة.	حفظ القارئ القصيدة .	VERB NOUN NOUN PUNCT
+663	verbes	قد حفظ القارئ القصيدة.	قد حفظ القارئ القصيدة .	PART VERB NOUN NOUN PUNCT
+664	verbes	حفظ القارئ النص.	حفظ القارئ النص .	VERB NOUN NOUN PUNCT
+665	verbes	قد حفظ القارئ النص.	قد حفظ القارئ النص .	PART VERB NOUN NOUN PUNCT
+666	noms_communs	حفظ السر واجب.	حفظ السر واجب .	NOUN NOUN ADJ PUNCT
+667	noms_communs	حفظ السر واجب جدا.	حفظ السر واجب جدا .	NOUN NOUN ADJ ADV PUNCT
+668	noms_communs	حفظ الهدوء واجب.	حفظ الهدوء واجب .	NOUN NOUN ADJ PUNCT
+669	noms_communs	حفظ الهدوء واجب جدا.	حفظ الهدوء واجب جدا .	NOUN NOUN ADJ ADV PUNCT
+670	noms_communs	حفظ النظام واجب.	حفظ النظام واجب .	NOUN NOUN ADJ PUNCT
+671	noms_communs	حفظ النظام واجب جدا.	حفظ النظام واجب جدا .	NOUN NOUN ADJ ADV PUNCT
+672	clitiques	استعمل المدرس حاسوبه.	استعمل المدرس حاسوب ه .	VERB NOUN NOUN PRON PUNCT
+673	questions	هل استعمل المدرس الحاسوب؟	هل استعمل المدرس الحاسوب ؟	PART VERB NOUN NOUN PUNCT
+674	clitiques	أغلق المدرس دفتره.	أغلق المدرس دفتر ه .	VERB NOUN NOUN PRON PUNCT
+675	questions	هل أغلق المدرس الدفتر؟	هل أغلق المدرس الدفتر ؟	PART VERB NOUN NOUN PUNCT
+676	clitiques	نظف المدرس مكتبه.	نظف المدرس مكتب ه .	VERB NOUN NOUN PRON PUNCT
+677	questions	هل نظف المدرس المكتب؟	هل نظف المدرس المكتب ؟	PART VERB NOUN NOUN PUNCT
+678	clitiques	قرأ المدرس تقريره.	قرأ المدرس تقرير ه .	VERB NOUN NOUN PRON PUNCT
+679	questions	هل قرأ المدرس التقرير؟	هل قرأ المدرس التقرير ؟	PART VERB NOUN NOUN PUNCT
+680	clitiques	استعمل الطفل حاسوبه.	استعمل الطفل حاسوب ه .	VERB NOUN NOUN PRON PUNCT
+681	questions	هل استعمل الطفل الحاسوب؟	هل استعمل الطفل الحاسوب ؟	PART VERB NOUN NOUN PUNCT
+682	clitiques	أغلق الطفل دفتره.	أغلق الطفل دفتر ه .	VERB NOUN NOUN PRON PUNCT
+683	questions	هل أغلق الطفل الدفتر؟	هل أغلق الطفل الدفتر ؟	PART VERB NOUN NOUN PUNCT
+684	clitiques	نظف الطفل مكتبه.	نظف الطفل مكتب ه .	VERB NOUN NOUN PRON PUNCT
+685	questions	هل نظف الطفل المكتب؟	هل نظف الطفل المكتب ؟	PART VERB NOUN NOUN PUNCT
+686	clitiques	قرأ الطفل تقريره.	قرأ الطفل تقرير ه .	VERB NOUN NOUN PRON PUNCT
+687	questions	هل قرأ الطفل التقرير؟	هل قرأ الطفل التقرير ؟	PART VERB NOUN NOUN PUNCT
+688	clitiques	استعمل الرجل حاسوبه.	استعمل الرجل حاسوب ه .	VERB NOUN NOUN PRON PUNCT
+689	questions	هل استعمل الرجل الحاسوب؟	هل استعمل الرجل الحاسوب ؟	PART VERB NOUN NOUN PUNCT
+690	clitiques	أغلق الرجل دفتره.	أغلق الرجل دفتر ه .	VERB NOUN NOUN PRON PUNCT
+691	questions	هل أغلق الرجل الدفتر؟	هل أغلق الرجل الدفتر ؟	PART VERB NOUN NOUN PUNCT
+692	clitiques	نظف الرجل مكتبه.	نظف الرجل مكتب ه .	VERB NOUN NOUN PRON PUNCT
+693	questions	هل نظف الرجل المكتب؟	هل نظف الرجل المكتب ؟	PART VERB NOUN NOUN PUNCT
+694	clitiques	قرأ الرجل تقريره.	قرأ الرجل تقرير ه .	VERB NOUN NOUN PRON PUNCT
+695	questions	هل قرأ الرجل التقرير؟	هل قرأ الرجل التقرير ؟	PART VERB NOUN NOUN PUNCT
+696	clitiques	استعمل العامل حاسوبه.	استعمل العامل حاسوب ه .	VERB NOUN NOUN PRON PUNCT
+697	questions	هل استعمل العامل الحاسوب؟	هل استعمل العامل الحاسوب ؟	PART VERB NOUN NOUN PUNCT
+698	clitiques	أغلق العامل دفتره.	أغلق العامل دفتر ه .	VERB NOUN NOUN PRON PUNCT
+699	questions	هل أغلق العامل الدفتر؟	هل أغلق العامل الدفتر ؟	PART VERB NOUN NOUN PUNCT
+700	clitiques	نظف العامل مكتبه.	نظف العامل مكتب ه .	VERB NOUN NOUN PRON PUNCT
+701	questions	هل نظف العامل المكتب؟	هل نظف العامل المكتب ؟	PART VERB NOUN NOUN PUNCT
+702	clitiques	قرأ العامل تقريره.	قرأ العامل تقرير ه .	VERB NOUN NOUN PRON PUNCT
+703	questions	هل قرأ العامل التقرير؟	هل قرأ العامل التقرير ؟	PART VERB NOUN NOUN PUNCT
+704	clitiques	استعمل الشاب حاسوبه.	استعمل الشاب حاسوب ه .	VERB NOUN NOUN PRON PUNCT
+705	questions	هل استعمل الشاب الحاسوب؟	هل استعمل الشاب الحاسوب ؟	PART VERB NOUN NOUN PUNCT
+706	clitiques	أغلق الشاب دفتره.	أغلق الشاب دفتر ه .	VERB NOUN NOUN PRON PUNCT
+707	questions	هل أغلق الشاب الدفتر؟	هل أغلق الشاب الدفتر ؟	PART VERB NOUN NOUN PUNCT
+708	clitiques	نظف الشاب مكتبه.	نظف الشاب مكتب ه .	VERB NOUN NOUN PRON PUNCT
+709	questions	هل نظف الشاب المكتب؟	هل نظف الشاب المكتب ؟	PART VERB NOUN NOUN PUNCT
+710	clitiques	قرأ الشاب تقريره.	قرأ الشاب تقرير ه .	VERB NOUN NOUN PRON PUNCT
+711	questions	هل قرأ الشاب التقرير؟	هل قرأ الشاب التقرير ؟	PART VERB NOUN NOUN PUNCT
+712	clitiques	استعمل المهندس حاسوبه.	استعمل المهندس حاسوب ه .	VERB NOUN NOUN PRON PUNCT
+713	questions	هل استعمل المهندس الحاسوب؟	هل استعمل المهندس الحاسوب ؟	PART VERB NOUN NOUN PUNCT
+714	clitiques	أغلق المهندس دفتره.	أغلق المهندس دفتر ه .	VERB NOUN NOUN PRON PUNCT
+715	questions	هل أغلق المهندس الدفتر؟	هل أغلق المهندس الدفتر ؟	PART VERB NOUN NOUN PUNCT
+716	clitiques	نظف المهندس مكتبه.	نظف المهندس مكتب ه .	VERB NOUN NOUN PRON PUNCT
+717	questions	هل نظف المهندس المكتب؟	هل نظف المهندس المكتب ؟	PART VERB NOUN NOUN PUNCT
+718	clitiques	قرأ المهندس تقريره.	قرأ المهندس تقرير ه .	VERB NOUN NOUN PRON PUNCT
+719	questions	هل قرأ المهندس التقرير؟	هل قرأ المهندس التقرير ؟	PART VERB NOUN NOUN PUNCT
+720	clitiques	استعمل الباحث حاسوبه.	استعمل الباحث حاسوب ه .	VERB NOUN NOUN PRON PUNCT
+721	questions	هل استعمل الباحث الحاسوب؟	هل استعمل الباحث الحاسوب ؟	PART VERB NOUN NOUN PUNCT
+722	clitiques	أغلق الباحث دفتره.	أغلق الباحث دفتر ه .	VERB NOUN NOUN PRON PUNCT
+723	questions	هل أغلق الباحث الدفتر؟	هل أغلق الباحث الدفتر ؟	PART VERB NOUN NOUN PUNCT
+724	clitiques	نظف الباحث مكتبه.	نظف الباحث مكتب ه .	VERB NOUN NOUN PRON PUNCT
+725	questions	هل نظف الباحث المكتب؟	هل نظف الباحث المكتب ؟	PART VERB NOUN NOUN PUNCT
+726	clitiques	قرأ الباحث تقريره.	قرأ الباحث تقرير ه .	VERB NOUN NOUN PRON PUNCT
+727	questions	هل قرأ الباحث التقرير؟	هل قرأ الباحث التقرير ؟	PART VERB NOUN NOUN PUNCT
+728	clitiques	استعمل المدير حاسوبه.	استعمل المدير حاسوب ه .	VERB NOUN NOUN PRON PUNCT
+729	questions	هل استعمل المدير الحاسوب؟	هل استعمل المدير الحاسوب ؟	PART VERB NOUN NOUN PUNCT
+730	clitiques	أغلق المدير دفتره.	أغلق المدير دفتر ه .	VERB NOUN NOUN PRON PUNCT
+731	questions	هل أغلق المدير الدفتر؟	هل أغلق المدير الدفتر ؟	PART VERB NOUN NOUN PUNCT
+732	clitiques	نظف المدير مكتبه.	نظف المدير مكتب ه .	VERB NOUN NOUN PRON PUNCT
+733	questions	هل نظف المدير المكتب؟	هل نظف المدير المكتب ؟	PART VERB NOUN NOUN PUNCT
+734	clitiques	قرأ المدير تقريره.	قرأ المدير تقرير ه .	VERB NOUN NOUN PRON PUNCT
+735	questions	هل قرأ المدير التقرير؟	هل قرأ المدير التقرير ؟	PART VERB NOUN NOUN PUNCT
+736	clitiques	استعمل الطالب حاسوبه.	استعمل الطالب حاسوب ه .	VERB NOUN NOUN PRON PUNCT
+737	questions	هل استعمل الطالب الحاسوب؟	هل استعمل الطالب الحاسوب ؟	PART VERB NOUN NOUN PUNCT
+738	clitiques	أغلق الطالب دفتره.	أغلق الطالب دفتر ه .	VERB NOUN NOUN PRON PUNCT
+739	questions	هل أغلق الطالب الدفتر؟	هل أغلق الطالب الدفتر ؟	PART VERB NOUN NOUN PUNCT
+740	clitiques	نظف الطالب مكتبه.	نظف الطالب مكتب ه .	VERB NOUN NOUN PRON PUNCT
+741	questions	هل نظف الطالب المكتب؟	هل نظف الطالب المكتب ؟	PART VERB NOUN NOUN PUNCT
+742	clitiques	قرأ الطالب تقريره.	قرأ الطالب تقرير ه .	VERB NOUN NOUN PRON PUNCT
+743	questions	هل قرأ الطالب التقرير؟	هل قرأ الطالب التقرير ؟	PART VERB NOUN NOUN PUNCT
+744	clitiques	استعمل المعلم حاسوبه.	استعمل المعلم حاسوب ه .	VERB NOUN NOUN PRON PUNCT
+745	questions	هل استعمل المعلم الحاسوب؟	هل استعمل المعلم الحاسوب ؟	PART VERB NOUN NOUN PUNCT
+746	clitiques	أغلق المعلم دفتره.	أغلق المعلم دفتر ه .	VERB NOUN NOUN PRON PUNCT
+747	questions	هل أغلق المعلم الدفتر؟	هل أغلق المعلم الدفتر ؟	PART VERB NOUN NOUN PUNCT
+748	clitiques	نظف المعلم مكتبه.	نظف المعلم مكتب ه .	VERB NOUN NOUN PRON PUNCT
+749	questions	هل نظف المعلم المكتب؟	هل نظف المعلم المكتب ؟	PART VERB NOUN NOUN PUNCT
+750	clitiques	قرأ المعلم تقريره.	قرأ المعلم تقرير ه .	VERB NOUN NOUN PRON PUNCT
+751	questions	هل قرأ المعلم التقرير؟	هل قرأ المعلم التقرير ؟	PART VERB NOUN NOUN PUNCT
